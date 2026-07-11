@@ -1,0 +1,1441 @@
+{
+  "id": "2024-modelo-a",
+  "year": "2024",
+  "modelo": "A",
+  "title": "Examen 2024 — Modelo A",
+  "subtitle": "Auxiliar Administrativo AGE — Ingreso libre",
+  "keyType": "definitiva",
+  "questionCount": 89,
+  "scoring": {
+    "correct": 1,
+    "incorrect": -0.25,
+    "blank": 0,
+    "description": "+1 acierto, −0,25 error, en blanco 0 puntos"
+  },
+  "questions": [
+    {
+      "id": "2024-modelo-a-pri-10",
+      "number": 10,
+      "part": "Primera parte",
+      "topic": "Constitución Española",
+      "text": "¿Cuántos miembros del Consejo General del Poder Judicial propone el Senado conforme a la Constitución Española de 1978?",
+      "options": {
+        "a": "Dos.",
+        "b": "Cuatro.",
+        "c": "Cinco.",
+        "d": "Seis."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Cuatro.",
+      "explanation": "**Respuesta correcta:** B) Cuatro.\n\n**Explicación:**\nSegún el **artículo 122.3** de la Constitución Española, el Consejo General del Poder Judicial está integrado por 20 vocales (además del Presidente). De esos 20, 8 son elegidos entre abogados y otros juristas de reconocida competencia.\n\nLa Constitución establece expresamente que estos 8 vocales juristas se proponen a partes iguales por las Cámaras:\n- **4 a propuesta del Congreso de los Diputados**\n- **4 a propuesta del Senado**\n\n*(Ambos elegidos por mayoría de tres quintos).* Por lo tanto, la CE asigna directamente al Senado la propuesta de 4 de estos miembros."
+    },
+    {
+      "id": "2024-modelo-a-pri-11",
+      "number": 11,
+      "part": "Primera parte",
+      "topic": "Ley 40/2015",
+      "text": "Conforme a la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, las unidades administrativas a las que se les atribuyan funciones que tengan efectos jurídicos frente a terceros, o cuya actuación tenga carácter preceptivo, tendrán la consideración de:",
+      "options": {
+        "a": "Poderes públicos.",
+        "b": "Órganos superiores.",
+        "c": "Unidades vinculantes.",
+        "d": "Órganos administrativos."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Órganos administrativos.",
+      "explanation": "**Respuesta correcta:** D) Órganos administrativos.\n\n**Explicación:**\nDe acuerdo con el **artículo 5.1** de la Ley 40/2015, de Régimen Jurídico del Sector Público:\n\n*«Tendrán la consideración de **órganos administrativos** las unidades administrativas a las que se les atribuyan funciones que tengan efectos jurídicos frente a terceros, o cuya actuación tenga carácter preceptivo.»*\n\n**¿Por qué se suele fallar?**\nEs común confundir «unidad administrativa» (el bloque básico) con «órgano administrativo» (el que tiene poder de decisión). La regla clave: si lo que hace afecta a ciudadanos (terceros) o si su informe es obligatorio (preceptivo), automáticamente se considera *órgano administrativo*."
+    },
+    {
+      "id": "2024-modelo-a-pri-12",
+      "number": 12,
+      "part": "Primera parte",
+      "topic": "Ley 40/2015",
+      "text": "Conforme a la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, la estructura de las Delegaciones y Subdelegaciones del Gobierno se fijará por:",
+      "options": {
+        "a": "Real Decreto del Consejo de Ministros.",
+        "b": "Real Decreto del Presidente del Gobierno.",
+        "c": "Ley ordinaria.",
+        "d": "Orden del Ministerio de Política Territorial y Memoria Democrática."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Real Decreto del Consejo de Ministros.",
+      "explanation": "**Respuesta correcta:** A) Real Decreto del Consejo de Ministros.\n\n**Explicación:**\nSegún el **artículo 73.2** de la Ley 40/2015:\n\n*«La estructura de las Delegaciones y Subdelegaciones del Gobierno se fijará por **Real Decreto del Consejo de Ministros**, a propuesta del Ministerio responsable en materia de Administraciones Públicas...»*\n\n**💡 Truco para recordar:**\nLas Delegaciones representan a todo el Gobierno central en el territorio de una Comunidad Autónoma. Al afectar a la organización territorial del Estado, no lo decide un solo ministro mediante una Orden, sino que requiere la aprobación conjunta de todos mediante un **Real Decreto del Consejo de Ministros**."
+    },
+    {
+      "id": "2024-modelo-a-pri-13",
+      "number": 13,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Señala el artículo 150 de la Constitucion que \"El Estado podrá transferir o delegar en las Comunidades Autónomas facultades correspondientes a materia de titularidad estatal que por su propia naturaleza sean susceptibles de transferencia o delegación\". Esta transferencia o delegación se ha de hacer mediante:",
+      "options": {
+        "a": "Ley orgánica.",
+        "b": "Ley ordinaria.",
+        "c": "Ley marco.",
+        "d": "Ley de armonización cuando lo exija el interés general."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Ley orgánica.",
+      "explanation": "**Respuesta correcta:** A) Ley orgánica.\n\n**Justificación Legal:**\nLa respuesta correcta se fundamenta de manera literal y directa en el artículo 150.2 de la Constitución Española de 1978. Dicho precepto establece textualmente que: «El Estado podrá transferir o delegar en las Comunidades Autónomas, mediante ley orgánica, facultades correspondientes a materia de titularidad estatal que por su propia naturaleza sean susceptibles de transferencia o delegación». Por consiguiente, el instrumento normativo exigido constitucionalmente para llevar a cabo esta transferencia o delegación específica de competencias es, de forma exclusiva, la ley orgánica.\n\n**Análisis de las opciones incorrectas:**\n*   **B) Ley ordinaria:** Es incorrecta porque la Constitución exige expresamente el rango de ley orgánica (que requiere mayoría absoluta del Congreso para su aprobación) para este tipo de transferencias o delegaciones, no bastando una ley ordinaria.\n*   **C) Ley marco:** Es incorrecta. Las leyes marco se regulan en el artículo 150.1 de la Constitución y sirven para que las Cortes Generales atribuyan a las Comunidades Autónomas la facultad de dictar normas legislativas en materias de competencia estatal, pero siempre dentro del marco de los principios, bases y directrices fijados por una ley estatal. No es el instrumento para la transferencia o delegación de facultades del 150.2.\n*   **D) Ley de armonización cuando lo exija el interés general:** Es incorrecta. Las leyes de armonización están previstas en el artículo 150.3 de la Constitución y su finalidad no es transferir ni delegar competencias, sino establecer principios necesarios para armonizar las disposiciones normativas de las Comunidades Autónomas, incluso en materias de su competencia, cuando así lo exija el interés general.\n\n**Trampa o Error común:**\nEl opositor suele fallar esta pregunta al confundir los tres apartados del artículo 150 de la Constitución, mezclando el instrumento de la ley orgánica (150.2) con las leyes marco (150.1) o las leyes de armonización (150.3)."
+    },
+    {
+      "id": "2024-modelo-a-pri-14",
+      "number": 14,
+      "part": "Primera parte",
+      "topic": "Unión Europea",
+      "text": "¿De cuántos órganos consta el Tribunal de Justicia de la Unión Europea?",
+      "options": {
+        "a": "Uno, el Tribunal de Justicia.",
+        "b": "Dos, el Tribunal de Justicia y el Consejo de Abogados.",
+        "c": "Dos, el Tribunal General y el Consejo de Abogados.",
+        "d": "Dos, el Tribunal de Justicia y el Tribunal General."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Dos, el Tribunal de Justicia y el Tribunal General.",
+      "explanation": "**Respuesta correcta:** D) Dos, el Tribunal de Justicia y el Tribunal General.\n\n**Por que es correcta:**"
+    },
+    {
+      "id": "2024-modelo-a-pri-15",
+      "number": 15,
+      "part": "Primera parte",
+      "topic": "Ley 40/2015",
+      "text": "Según lo dispuesto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en la Administración General del Estado en el exterior son órganos directivos:",
+      "options": {
+        "a": "El Consejero de Política Exterior, los embajadores y representantes permanentes ante Organizaciones internacionales.",
+        "b": "El Consejero Ejecutivo de Política Exterior, los embajadores y representantes permanentes ante Organizaciones internacionales.",
+        "c": "Los embajadores y representantes permanentes ante Organizaciones internacionales.",
+        "d": "Los embajadores y representantes permanentes ante Organizaciones internacionales y el jefe de la oficina consular."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Los embajadores y representantes permanentes ante Organizaciones internacionales.",
+      "explanation": "**Respuesta correcta:** C) Los embajadores y representantes permanentes ante Organizaciones internacionales.\n\n**Por que es correcta:**"
+    },
+    {
+      "id": "2024-modelo-a-pri-16",
+      "number": 16,
+      "part": "Primera parte",
+      "topic": "Ley 40/2015",
+      "text": "Según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y salvo las excepciones previstas en esa misma ley, la organización de la Administración General del Estado responde:",
+      "options": {
+        "a": "A los principios de división funcional en Departamentos ministeriales, organismos autonomos y entes publicos y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas y Subdelegaciones del Gobierno en las provincias.",
+        "b": "A los principios de división funcional en Departamentos ministeriales, en Delegaciones del Gobierno en las Comunidades Autónomas y Subdelegaciones del Gobierno en las provincias.",
+        "c": "A los principios de división funcional en Departamentos ministeriales y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas.",
+        "d": "A los principios de división funcional en Organizacion Central, Organización Territorial y Administracion General del Estado en el exterior."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "A los principios de división funcional en Departamentos ministeriales y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas.",
+      "explanation": "**Respuesta correcta:** C) A los principios de división funcional en Departamentos ministeriales y de gestión territorial integrada en Delegaciones"
+    },
+    {
+      "id": "2024-modelo-a-pri-17",
+      "number": 17,
+      "part": "Primera parte",
+      "topic": "Ley 39/2015",
+      "text": "En relación con el artículo 107 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, previa su declaración de lesividad para el interés público, las Administraciones Públicas podrán impugnar ante el orden jurisdiccional contencioso-administrativo:",
+      "options": {
+        "a": "Los actos favorables para los interesados que sean anulables.",
+        "b": "Los actos desfavorables para los interesados que sean nulos de pleno derecho.",
+        "c": "Los actos favorables y desfavorables para los interesados que sean anulables.",
+        "d": "Los actos favorables para los interesados, ya sean nulos de pleno derecho o anulables."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Los actos favorables para los interesados que sean anulables.",
+      "explanation": "**Respuesta correcta:** A) Los actos favorables para los interesados que sean anulables.\n\n**Por que es correcta:**"
+    },
+    {
+      "id": "2024-modelo-a-pri-18",
+      "number": 18,
+      "part": "Primera parte",
+      "topic": "TREBEP",
+      "text": "De acuerdo con la Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección, el candidato deberá presentarse para tomar posesión de su puesto de trabajo en el plazo máximo de:",
+      "options": {
+        "a": "Tres días naturales desde el nombramiento.",
+        "b": "Tres días hábiles desde el nombramiento.",
+        "c": "Cinco días hábiles desde el nombramiento.",
+        "d": "Cinco días naturales desde el nombramiento."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Tres días naturales desde el nombramiento.",
+      "explanation": "**Respuesta correcta:** A) Tres días naturales desde el nombramiento.\n\n**Por que es correcta:**\nSegún el artículo 12.2 de la Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, \"el candidato propuesto deberá presentarse para tomar posesión de su puesto de trabajo en el plazo máximo de tres días naturales desde el nombramiento\". Esta disposición establece claramente el tipo y la duración del plazo para el"
+    },
+    {
+      "id": "2024-modelo-a-pri-19",
+      "number": 19,
+      "part": "Primera parte",
+      "topic": "Ley 39/2015",
+      "text": "En lo que respecta a la notificación en papel y, de conformidad con el artículo 42 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando la notificación se practique en el domicilio del interesado, de no hallarse presente, podrá hacerse cargo de la misma:",
+      "options": {
+        "a": "Cualquier persona mayor de doce años que se encuentre en el domicilio y haga constar su identidad.",
+        "b": "Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.",
+        "c": "Cualquier persona mayor de dieciséis años que se encuentre en el domicilio sin ser necesario hacer constar su identidad.",
+        "d": "Cualquier persona mayor de dieciocho años que se encuentre en el domicilio sin ser necesario hacer constar su identidad."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.",
+      "explanation": "**Respuesta correcta:** B) Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.\n\n**Por que es correcta:**\nEl artículo 42.2 de la Ley 39/20"
+    },
+    {
+      "id": "2024-modelo-a-pri-20",
+      "number": 20,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según el texto refundido de la Ley del Estatuto Básico del Empleado Público, las infracciones muy graves prescribirán:",
+      "options": {
+        "a": "A los tres años.",
+        "b": "A los dos años.",
+        "c": "A los seis meses.",
+        "d": "A los seis años."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "A los tres años.",
+      "explanation": "**Respuesta correcta:** A) A los tres años.\n\n**Justificación Legal:**\nLa respuesta correcta se fundamenta en el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP). En concreto, el **Artículo 97.1**, relativo a la prescripción de las infracciones y sanciones, establece literalmente que: *\"Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses\"*. Por tanto, al tratarse de una infracción muy grave, el plazo legal exacto es de tres años.\n\n**Análisis de las opciones incorrectas:**\n*   **B) A los dos años:** Es incorrecta porque este es el plazo de prescripción estipulado en el mismo artículo 97.1 del TREBEP para las infracciones **graves**, no para las muy graves.\n*   **C) A los seis meses:** Es incorrecta porque este es el plazo de prescripción correspondiente a las infracciones **leves**.\n*   **D) A los seis años:** Es incorrecta porque este plazo no existe en el régimen disciplinario del TREBEP para la prescripción de ninguna infracción ni sanción.\n\n**Trampa o Error común:**\nEl opositor suele fallar esta pregunta por memorizar incorrectamente la escala de plazos (tres años, dos años, seis meses) y confundir el plazo de las infracciones muy graves con el de las graves, o por mezclar los plazos de prescripción de las infracciones con los plazos de prescripción de las sanciones."
+    },
+    {
+      "id": "2024-modelo-a-pri-21",
+      "number": 21,
+      "part": "Primera parte",
+      "topic": "Ley 40/2015",
+      "text": "Corresponde a los órganos superiores de la Administración General del Estado, según lo dispuesto en el artículo 55 de la ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+      "options": {
+        "a": "Establecer los planes de actuación de la organización situada bajo su responsabilidad.",
+        "b": "Establecer los planes de actuación de la organización situada bajo su responsabilidad, así como su desarrollo y ejecución.",
+        "c": "El desarrollo y ejecución de los planes de actuación de la organización.",
+        "d": "La evaluación de la gestión realizada por el órgano directivo competente, sin perjuicio del control establecido por la Ley General Presupuestaria."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Establecer los planes de actuación de la organización situada bajo su responsabilidad.",
+      "explanation": "**Respuesta correcta:** A) Establecer los planes de actuación de la organización situada bajo su responsabilidad.\n\n**Por que es correcta"
+    },
+    {
+      "id": "2024-modelo-a-pri-22",
+      "number": 22,
+      "part": "Primera parte",
+      "topic": "Ley 39/2015",
+      "text": "¿Qué establece el artículo 3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas respecto a la capacidad de obrar de los grupos de afectados?",
+      "options": {
+        "a": "No tendrán capacidad de obrar en el procedimiento administrativo.",
+        "b": "Tendrán capacidad de obrar cuando una disposición de carácter general así lo declare expresamente.",
+        "c": "Tendrán capacidad de obrar cuando un reglamento así lo declare expresamente.",
+        "d": "Tendrán capacidad de obrar cuando la ley así lo declare expresamente."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Tendrán capacidad de obrar cuando la ley así lo declare expresamente.",
+      "explanation": "**Respuesta correcta:** D) Tendrán capacidad de obrar cuando la ley así lo declare expresamente.\n\n**Por que es"
+    },
+    {
+      "id": "2024-modelo-a-pri-24",
+      "number": 24,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según el artículo 2 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, ¿cuál de las siguientes entidades es un organismo público vinculado o dependiente de la Administración General del Estado?",
+      "options": {
+        "a": "Sociedades mercantiles.",
+        "b": "Autoridades administrativas independientes.",
+        "c": "Fondos sin personalidad jurídica.",
+        "d": "Entidades Públicas Empresariales."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Entidades Públicas Empresariales.",
+      "explanation": "**Respuesta correcta:** D) Entidades Públicas Empresariales.\n\n**Por que es correcta:**\nEl artículo 2.1"
+    },
+    {
+      "id": "2024-modelo-a-pri-25",
+      "number": 25,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Conforme al artículo 40 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, en relación con la clasificación económica de los estados de gastos, se distinguen como créditos para operaciones de capital:",
+      "options": {
+        "a": "Los gastos de personal.",
+        "b": "El Fondo de Contingencia.",
+        "c": "Las transferencias corrientes.",
+        "d": "Las inversiones reales."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Las inversiones reales.",
+      "explanation": "**Respuesta correcta:** D) Las inversiones reales.\n\n**Por que es correcta:**\nConforme al artículo 40 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, los créditos del estado de gastos se clasifican económicamente. Dicho artículo establece explícitamente que los capítulos 6 (Inversiones reales) y 7 (Transferencias de capital) constituyen los créditos para **operaciones de capital**. Por tanto, las inversiones reales son una de"
+    },
+    {
+      "id": "2024-modelo-a-pri-26",
+      "number": 26,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según la Ley 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, en cuanto a la tutela judicial efectiva regulada en su artículo 12, ¿quién es la persona legitimada en los litigios sobre acoso sexual y acoso por razón de sexo?",
+      "options": {
+        "a": "Cualquier persona física o jurídica.",
+        "b": "Cualquier persona física con o sin interés legítimo.",
+        "c": "Cualquier persona jurídica con o sin interés legítimo.",
+        "d": "La persona acosada."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "La persona acosada.",
+      "explanation": "**Respuesta correcta:** D) La persona acosada.\n\n**Por que es correcta:**\nSegún el artículo 12 de la Ley 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, se establece de forma explícita que \"La persona acosada será la única"
+    },
+    {
+      "id": "2024-modelo-a-pri-27",
+      "number": 27,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Conforme al artículo 9 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, se constituye el Consejo de Participación de personas LGTBI, órgano dependiente del:",
+      "options": {
+        "a": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
+        "b": "Ministerio de Igualdad.",
+        "c": "Ministerio de Derechos Sociales, Consumo y Agenda 2030.",
+        "d": "Ministerio de Inclusión, Seguridad Social y Migraciones."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Ministerio de Igualdad.",
+      "explanation": "**Respuesta correcta:** B) Ministerio de Igualdad.\n\n**Justificación Legal:**\nLa respuesta correcta se fundamenta de forma directa en el artículo 9.1 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI. Dicho precepto legal establece textualmente que: \"Se constituye el Consejo de Participación de las personas LGTBI, como órgano colegiado de participación ciudadana en materia de derechos y libertades de las personas LGTBI, adscrito al Ministerio de Igualdad\". Por tanto, la dependencia orgánica recae de manera exclusiva en este departamento ministerial.\n\n**Análisis de las opciones incorrectas:**\n*   A) Ministerio de la Presidencia, Justicia y Relaciones con las Cortes: Es incorrecta porque, aunque este Ministerio tiene un papel transversal en la coordinación del Gobierno y la defensa de derechos fundamentales, la Ley 4/2023 no le atribuye la adscripción de este Consejo específico.\n*   C) Ministerio de Derechos Sociales, Consumo y Agenda 2030: Es incorrecta. Aunque las políticas de protección a colectivos históricamente discriminados pueden parecer vinculadas a los \"derechos sociales\", la estructura orgánica del Estado separa estas competencias, otorgando las relativas a la no discriminación por orientación sexual e identidad de género al Ministerio de Igualdad.\n*   D) Ministerio de Inclusión, Seguridad Social y Migraciones: Es incorrecta, ya que las competencias de este departamento se centran en la gestión del sistema de la Seguridad Social, las políticas de extranjería y la inclusión sociolaboral, careciendo de competencias directas sobre el Consejo de Participación LGTBI.\n\n**Trampa o Error común:**\nEl opositor podría fallar esta pregunta al dudar entre el Ministerio de Igualdad y el Ministerio de Derechos Sociales, ya que es frecuente confundir la distribución exacta de competencias orgánicas cuando se trata de políticas de bienestar, diversidad y protección ciudadana."
+    },
+    {
+      "id": "2024-modelo-a-pri-28",
+      "number": 28,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "De acuerdo con el artículo 29 del texto refundido de la Ley del Estatuto Básico del Empleado Público, las cantidades destinadas a financiar aportaciones a planes de pensiones o contratos de seguros tendrán a todos los efectos la consideración de:",
+      "options": {
+        "a": "Indemnizaciones.",
+        "b": "Retribuciones básicas.",
+        "c": "Retribuciones diferidas.",
+        "d": "Retribuciones complementarias."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Retribuciones diferidas.",
+      "explanation": "**Respuesta correcta:** C) Retribuciones diferidas.\n\n**Por que es correcta:**\nEl artículo 29 del texto"
+    },
+    {
+      "id": "2024-modelo-a-pri-29",
+      "number": 29,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según el artículo 2 de la Orden TDF/379/2024, de 26 de abril, para la regulación de especialidades de los procedimientos de provisión de puestos del personal directivo público profesional y las herramientas para su gestión en el marco de lo dispuesto en el Real Decreto-ley 6/2023, de 19 de diciembre, la provisión de puestos de personal directivo público profesional en la Administración del Estado se realizará mediante el sistema de:",
+      "options": {
+        "a": "Concurso.",
+        "b": "Adscripción provisional.",
+        "c": "Reasignación de efectivos.",
+        "d": "Libre designación."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Libre designación.",
+      "explanation": "**Respuesta correcta:** D) Libre designación.\n\n**Por que es correcta:**\nEl artículo 2 de la Orden TDF/379/2024, de 26 de abril, establece de forma explícita que \"La provisión de puestos de personal directivo público profesional"
+    },
+    {
+      "id": "2024-modelo-a-pri-30",
+      "number": 30,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "El intervalo de niveles en el Subgrupo C2, conforme la Resolución de la Secretaría de Estado de Función Pública, de 7 de mayo de 2024, para la adecuación de los puestos de trabajo a la disposición transitoria sexta del Real Decreto-Ley 6/2023, de 19 de diciembre, es:",
+      "options": {
+        "a": "Nivel mínimo 14 y nivel máximo 18.",
+        "b": "Nivel mínimo 12 y nivel máximo 18.",
+        "c": "Nivel mínimo 16 y nivel máximo 22.",
+        "d": "Nivel mínimo 14 y nivel máximo 20."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Nivel mínimo 14 y nivel máximo 18.",
+      "explanation": "**Respuesta correcta:** A) Nivel mínimo 14 y nivel máximo 18.\n\n**Justificación Legal:**\nLa respuesta correcta se fundamenta en el apartado Primero de la Resolución de la Secretaría de Estado de Función Pública, de 7 de mayo de 2"
+    },
+    {
+      "id": "2024-modelo-a-pri-31",
+      "number": 31,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras es el sinónimo de AGLOMERADO.",
+      "options": {
+        "a": "Defecto.",
+        "b": "Amalgama.",
+        "c": "Avanzado.",
+        "d": "Necesario."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Amalgama.",
+      "explanation": "**Respuesta correcta:** B) Amalgama.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de aptitud verbal (psicotécnicos), la justificación se basa en el Diccionario de la lengua española (RAE). «Aglomerado» es un conjunto de elementos unidos o acumulados, cuyo sinónimo directo es «amalgama», que define la mezcla o unión de cosas de distinta naturaleza.\n\n**Análisis rápido del resto:**\n* A) Defecto: Falsa, significa imperfección o carencia, sin relación con la unión de elementos.\n* C) Avanzado: Falsa, indica algo adelantado o en una etapa posterior, sin vínculo semántico.\n* D) Necesario: Falsa, se refiere a algo indispensable u obligatorio, no a una mezcla.\n\n**El error común:**\nDesconocer el significado exacto de palabras cultas habituales en los psicotécnicos de vocabulario."
+    },
+    {
+      "id": "2024-modelo-a-pri-32",
+      "number": 32,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras es el antónimo de la palabra NULIDAD.",
+      "options": {
+        "a": "Competencia.",
+        "b": "Triste.",
+        "c": "Alzado.",
+        "d": "Franco."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Competencia.",
+      "explanation": "**Respuesta correcta:** A) Competencia.\n\n**Por que es correcta:**\nEn el ámbito del Derecho Administrativo, la"
+    },
+    {
+      "id": "2024-modelo-a-pri-33",
+      "number": 33,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras es el antónimo de la palabra FÚTIL.",
+      "options": {
+        "a": "Aceitoso.",
+        "b": "Conjuntado.",
+        "c": "Pálido.",
+        "d": "Esencial."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Esencial.",
+      "explanation": "**Respuesta correcta:** D) Esencial.\n\n**Justificación Legal:**\nSegún el Diccionario de la lengua española (RAE), «fútil» significa de poco aprecio o importancia. Por tanto, su antónimo directo es «esencial», que hace referencia a lo sustancial, principal o de máxima relevancia.\n\n**Análisis rápido del resto:**\n* A) Aceitoso: Se refiere a algo que tiene o contiene aceite, sin relación semántica con la importancia.\n* B) Conjuntado: Significa coordinado o armonioso, no guarda relación de antonimia con fútil.\n* C) Pálido: Relativo a la falta de color o viveza, sin ningún vínculo con la futilidad.\n\n**El error común:**\nConfundir «fútil» con «frágil» o desconocer su significado exacto de poca importancia."
+    },
+    {
+      "id": "2024-modelo-a-pri-34",
+      "number": 34,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras es el sinónimo de ALIFAFE.",
+      "options": {
+        "a": "Indisposición.",
+        "b": "Salvar.",
+        "c": "Terruño.",
+        "d": "Cita."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Indisposición.",
+      "explanation": "**Respuesta correcta:** A) Indisposición.\n\n**Por que es correcta:**\nSegún el Diccionario de la Real Academia"
+    },
+    {
+      "id": "2024-modelo-a-pri-35",
+      "number": 35,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras es el antónimo de la palabra EMBUSTE.",
+      "options": {
+        "a": "Yuca.",
+        "b": "Gracia.",
+        "c": "Verdad.",
+        "d": "Modo."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Verdad.",
+      "explanation": "**Respuesta correcta:** C) Verdad.\n\n**Por que es correcta:**\nEsta pregunta evalúa el conocimiento del vocabulario general"
+    },
+    {
+      "id": "2024-modelo-a-pri-36",
+      "number": 36,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras contiene un error ortográfico.",
+      "options": {
+        "a": "Varniz.",
+        "b": "Baño.",
+        "c": "Pátina.",
+        "d": "Grabar."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Varniz.",
+      "explanation": "**Respuesta correcta:** A) Varniz.\n\n**Justificación Legal:**\nLa opción contiene un error ortográfico evidente, ya que la forma correcta es «barniz». Según las normas de la Real Academia Española (RAE), esta palabra se escribe siempre con «b» inicial.\n\n**Análisis rápido del resto:**\n- B) Baño: Es correcta; se escribe con «b» y sin tilde por ser llana terminada en vocal.\n- C) Pátina: Es correcta; lleva tilde obligatoria por ser una palabra esdrújula.\n- D) Grabar: Es correcta; se escribe con «b» al referirse a registrar datos o esculpir.\n\n**El error común:**\nConfundir la «b» y la «v» debido a que ambas letras se pronuncian exactamente igual."
+    },
+    {
+      "id": "2024-modelo-a-pri-37",
+      "number": 37,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras es el sinónimo de LAPSO.",
+      "options": {
+        "a": "Traumático.",
+        "b": "Transcurso.",
+        "c": "Falaz.",
+        "d": "Numeroso."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Transcurso.",
+      "explanation": "**Respuesta correcta:** B) Transcurso.\n\n**Justificación Legal:**\nSegún el Diccionario de la lengua española (RAE), \"lapso\" significa tiempo que transcurre entre dos límites. Al tratarse de una pregunta de aptitud verbal (psicotécnico), se evalúa la precisión léxica, siendo \"transcurso\" (acción de transcurrir el tiempo) su sinónimo directo.\n\n**Análisis rápido del resto:**\n* A) Traumático: Falso, define algo que produce un trauma o choque emocional.\n* C) Falaz: Falso, significa embustero o que esconde una mentira.\n* D) Numeroso: Falso, hace referencia a una gran cantidad de elementos.\n\n**El error común:**\nConfundir \"lapso\" con \"lapsus\" (error) y no relacionarlo con el paso del tiempo."
+    },
+    {
+      "id": "2024-modelo-a-pri-38",
+      "number": 38,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Dadas las siguientes equivalencias: a=0001, b=0010, c=0100, d=1000, e=0011, f=0101 ¿Qué serie de letras corresponde a la siguiente serie de números?: 0001010001000010",
+      "options": {
+        "a": "faeb",
+        "b": "accb",
+        "c": "baed",
+        "d": "ecbd"
+      },
+      "correctLetter": "b",
+      "correctAnswer": "accb",
+      "explanation": "**Respuesta correcta:** B) accb\n\n**Por que es correcta:**\nEsta pregunta es un ejercicio de decodificación lógica"
+    },
+    {
+      "id": "2024-modelo-a-pri-39",
+      "number": 39,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras contiene un error ortográfico.",
+      "options": {
+        "a": "Giñapo.",
+        "b": "Saya.",
+        "c": "Tramoya.",
+        "d": "Ajonjolí."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Giñapo.",
+      "explanation": "**Respuesta correcta:** A) Giñapo.\n\n**Justificación Legal:**\nLa palabra contiene un error ortográfico ya que la forma correcta, según el Diccionario de la lengua española (RAE), es «guiñapo». Para representar el fonema /g/ suave ante las vocales «e» o «i», la regla ortográfica exige intercalar una «u» muda (gue, gui).\n\n**Análisis rápido del resto:**\n* B) Saya: Escrita correctamente con «y» (prenda de vestir o falda).\n* C) Tramoya: Escrita correctamente con «y» (maquinaria teatral o enredo).\n* D) Ajonjolí: Escrita correctamente con «j» y con tilde por ser aguda terminada en vocal.\n\n**El error común:**\nOlvidar la «u» muda necesaria para el sonido suave de la «g» ante «i»."
+    },
+    {
+      "id": "2024-modelo-a-pri-40",
+      "number": 40,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Tenemos 12 bolas en una bolsa de las cuales 4 son rojas, 3 son verdes y 5 son azules. Si seleccionamos una bola al azar, ¿cuál es la probabilidad de que sea roja?",
+      "options": {
+        "a": "12,50 %",
+        "b": "25,10 %",
+        "c": "41,15 %",
+        "d": "33,33 %"
+      },
+      "correctLetter": "d",
+      "correctAnswer": "33,33 %",
+      "explanation": "**Respuesta correcta:** D) 33,33 %\n\n**Justificación Legal:**\nAl tratarse de una pregunta de psicotécnicos matemáticos, se aplica la regla de Laplace, que divide los casos favorables entre los casos posibles. Dividiendo 4 bolas rojas entre el total de 12 bolas obtenemos la fracción 4/12, que simplificada es 1/3, equivalente al 33,33 %.\n\n**Análisis rápido del resto:**\nLas opciones A, B y C son incorrectas porque no corresponden al resultado matemático de dividir 4 entre 12.\n\n**El error común:**\nCalcular mal la división o hallar la probabilidad de otro color por leer rápido."
+    },
+    {
+      "id": "2024-modelo-a-pri-41",
+      "number": 41,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras contiene un error ortográfico.",
+      "options": {
+        "a": "Harapo.",
+        "b": "Jabalí.",
+        "c": "Halgama.",
+        "d": "Jirón."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Halgama.",
+      "explanation": "**Respuesta correcta:** C) Halgama.\n\n**Por que es correcta:**\nEsta pregunta evalúa conocimientos de ortografía"
+    },
+    {
+      "id": "2024-modelo-a-pri-42",
+      "number": 42,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Dadas las siguientes equivalencias: d=0101, k=0110, l=1101, p=1010, r=0010, t=1001 ¿Qué serie de letras corresponde a la siguiente serie de números?: 1010010110011101",
+      "options": {
+        "a": "pdtl",
+        "b": "klpd",
+        "c": "rdkl",
+        "d": "tdkr"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "pdtl",
+      "explanation": "**Respuesta correcta:** A) pdtl\n\n**Por que es correcta:**\nLa pregunta es un ejercicio de razonamiento"
+    },
+    {
+      "id": "2024-modelo-a-pri-43",
+      "number": 43,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Dadas las siguientes equivalencias: g=1001, i=1011, b=0010, r=1101, a=0011, x=0100. ¿Qué serie de letras corresponde a la siguiente serie de números?: 1011001110010010",
+      "options": {
+        "a": "axig",
+        "b": "iixb",
+        "c": "iagb",
+        "d": "gxai"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "iagb",
+      "explanation": "**Respuesta correcta:** C) iagb\n\n**Por que es correcta:**\nLa pregunta establece una serie de equivalencias entre"
+    },
+    {
+      "id": "2024-modelo-a-pri-44",
+      "number": 44,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Si el número total de empleados de una oficina es 73 y 12 están en el departamento comercial, ¿qué porcentaje suponen el resto de los empleados de los otros departamentos?",
+      "options": {
+        "a": "92,55 %",
+        "b": "64,15 %",
+        "c": "83,56 %",
+        "d": "79,85 %"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "83,56 %",
+      "explanation": "**Respuesta correcta:** C) 83,56 %\n\n**Justificación Legal:**\nAl tratarse de una pregunta de tipo psicotécnico/matemático, primero restamos los empleados comerciales al total para obtener el resto de la plantilla (73 - 12 = 61 empleados). A continuación, calculamos el porcentaje que representan sobre el total mediante una regla de tres simple: (61 / 73) x 100 = 83,56 %.\n\n**Análisis rápido del resto:**\nLas opciones A, B y D son incorrectas porque son resultados matemáticos aleatorios que no equivalen a la proporción de 61 sobre 73.\n\n**El error común:**\nCalcular el porcentaje de los 12 empleados comerciales (16,43 %) en lugar del resto."
+    },
+    {
+      "id": "2024-modelo-a-pri-45",
+      "number": 45,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de los siguientes números continúa la secuencia 5, 1, 5, 2, 10, 3, _",
+      "options": {
+        "a": "13",
+        "b": "17",
+        "c": "33",
+        "d": "30"
+      },
+      "correctLetter": "d",
+      "correctAnswer": "30",
+      "explanation": "La respuesta correcta es la opción D: 30.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 13\n• B) 17\n• C) 33"
+    },
+    {
+      "id": "2024-modelo-a-pri-46",
+      "number": 46,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de los siguientes números continúa la secuencia: 48, 2, 24, 2, 12, 2, _",
+      "options": {
+        "a": "5",
+        "b": "11",
+        "c": "6",
+        "d": "15"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "6",
+      "explanation": "**Respuesta correcta:** C) 6\n\n**Justificación Legal:**\nAl tratarse de una pregunta de tipo psicotécnico, no aplica normativa legal. La lógica de la secuencia intercala un número constante (2) en las posiciones pares, mientras que en las posiciones impares divide el número anterior entre dos (48, 24, 12), por lo que el siguiente término es 12 / 2 = 6.\n\n**Análisis rápido del resto:**\nLas opciones A (5), B (11) y D (15) son falsas porque no resultan de dividir el último término impar (12) entre dos.\n\n**El error común:**\nBuscar una relación matemática continua entre todos los números sin separar las dos series."
+    },
+    {
+      "id": "2024-modelo-a-pri-47",
+      "number": 47,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Se sortean 5 teléfonos móviles, 3 tabletas, y 1 ordenador portátil. Si somos 9 personas y recibiremos un objeto cada uno, ¿qué probabilidad tenemos de que nos toque el ordenador portátil?",
+      "options": {
+        "a": "15,90 %",
+        "b": "13,33 %",
+        "c": "11,11 %",
+        "d": "10,25 %"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "11,11 %",
+      "explanation": "**Respuesta correcta:** C) 11,11 %\n\n**Justificación Legal:**\nAl tratarse de una pregunta de carácter psicotécnico matemático, se aplica la regla de Laplace calculando los casos favorables entre los casos posibles. Existe 1 solo ordenador portátil (caso favorable) a repartir entre un total de 9 objetos y 9 personas (casos posibles), por lo que la probabilidad es 1/9, lo que equivale al 11,11 %.\n\n**Análisis rápido del resto:**\nLas demás alternativas son distractores numéricos incorrectos que no resultan de dividir uno entre nueve.\n\n**El error común:**\nDividir incorrectamente o excluir el portátil del recuento total de los objetos sorteados."
+    },
+    {
+      "id": "2024-modelo-a-pri-48",
+      "number": 48,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de los siguientes números continúa la secuencia: 32, -3, 29, 5, 34, -2, _",
+      "options": {
+        "a": "29",
+        "b": "36",
+        "c": "28",
+        "d": "32 Cuadro Biblioteca"
+      },
+      "correctLetter": "d",
+      "correctAnswer": "32 Cuadro Biblioteca",
+      "explanation": "La respuesta correcta es la opción D: 32 Cuadro Biblioteca.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 29\n• B) 36\n• C) 28"
+    },
+    {
+      "id": "2024-modelo-a-pri-49",
+      "number": 49,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación se refiere al nombre del título, ¿en cuál de las siguientes ubicaciones, habría que colocar este libro? Tema: Derecho Económico. Nombre: \"Trabajo temporal. Tributación\".",
+      "options": {
+        "a": "Planta: 1. Pasillo: 2 izquierda. Estanterías: 2 a 5.",
+        "b": "Planta: 1. Pasillo: 3 derecha. Estanterías: 2 a 5.",
+        "c": "Planta: 2. Pasillo: 2 derecha. Estanterías: 3 a 5.",
+        "d": "Planta: 1. Pasillo: 3 derecha. Estanterías: 1 a 5."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Planta: 1. Pasillo: 3 derecha. Estanterías: 1 a 5.",
+      "explanation": "**Respuesta correcta:** D) Planta: 1. Pasillo: 3 derecha. Estanterías: 1 a 5.\n\n**Justificación Legal:**\nAl tratarse de un ejercicio psicotécnico de clasificación y archivo, la solución se obtiene cruzando los datos del cuadro facilitado en el examen. El libro pertenece a la materia \"Derecho Económico\" y, dado que la ubicación se basa en el título, la letra \"T\" de \"Trabajo temporal. Tributación\" encaja exactamente en el rango alfabético asignado a la Planta 1, Pasillo 3 derecha, Estanterías 1 a 5.\n\n**Análisis rápido del resto:**\n*   A) Falsa porque el pasillo 2 izquierda corresponde a otro rango alfabético dentro del cuadro.\n*   B) Falsa porque el rango de estanterías 2 a 5 no incluye la letra \"T\" del título.\n*   C) Falsa porque sitúa el manual en la Planta 2, destinada a una materia diferente.\n\n**El error común:**\nClasificar usando la letra del tema en lugar del orden alfabético del título."
+    },
+    {
+      "id": "2024-modelo-a-pri-50",
+      "number": 50,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación se refiere al nombre del título, ¿cuál de los siguientes títulos se ubicará en la planta 3, pasillo 1 izquierda, estanterías 1 a 4?",
+      "options": {
+        "a": "Tema: Derecho económico. Nombre: \"Leyes aduaneras de la Unión Europea\".",
+        "b": "Tema: Geografía política. Nombre: \"Agricultura en el sur de Europa\".",
+        "c": "Tema: Geografía física. Nombre: \"Picos más altos de España.",
+        "d": "Tema: Derecho laboral. Nombre: \"Contratos y acuerdos laborales\"."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Tema: Geografía política. Nombre: \"Agricultura en el sur de Europa\".",
+      "explanation": "La respuesta correcta es la opción B: Tema: Geografía política. Nombre: \"Agricultura en el sur de Europa\"..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Tema: Derecho económico. Nombre: \"Leyes aduaneras de la Unión Europea\".\n• C) Tema: Geografía física. Nombre: \"Picos más altos de España.\n• D) Tema: Derecho laboral. Nombre: \"Contratos y acuerdos laborales\"."
+    },
+    {
+      "id": "2024-modelo-a-pri-51",
+      "number": 51,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Biblioteca, cuál de los siguientes temas tiene un mayor número total de títulos?",
+      "options": {
+        "a": "Geografía Física.",
+        "b": "Derecho Laboral.",
+        "c": "Derecho Económico.",
+        "d": "Geografía Política."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Derecho Laboral.",
+      "explanation": "**Respuesta correcta:** B) Derecho Laboral.\n\n**Justificación Legal:**\nAl tratarse de un ejercicio práctico de interpretación de datos, la respuesta no se basa en legislación, sino en el análisis matemático del \"cuadro Biblioteca\" adjunto al examen. La suma directa de"
+    },
+    {
+      "id": "2024-modelo-a-pri-52",
+      "number": 52,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Biblioteca, ¿cuál de los siguientes temas tiene un número total de títulos superior a la media de títulos por tema?",
+      "options": {
+        "a": "Geografía Política.",
+        "b": "Geografía Cartografía.",
+        "c": "Derecho Económico.",
+        "d": "Geografía Física."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Derecho Económico.",
+      "explanation": "**Respuesta correcta:** C) Derecho Económico.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de análisis de datos y aptitud matemática, la solución se obtiene calculando la media aritmética (suma del total de títulos dividida entre el número de temas del cuadro). Al comparar los resultados, \"Derecho Económico\" es la única materia de las opciones dadas cuyo valor supera estrictamente la cifra de la media calculada.\n\n**Análisis rápido del resto:**\nLas opciones A, B y D son incorrectas porque su número total de títulos es igual o inferior a la media.\n\n**El error común:**\nElegir un tema con valor igual a la media, olvidando que debe ser superior."
+    },
+    {
+      "id": "2024-modelo-a-pri-53",
+      "number": 53,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación se refiere al nombre del título, ¿en cuál de las siguientes ubicaciones, habría que colocar este libro? Tema: Geografía física. Nombre: \"Cordilleras asiáticas\".",
+      "options": {
+        "a": "Planta: 3 Pasillo: 1 derecha. Estanterías: 1 a 4.",
+        "b": "Planta: 2 Pasillo: 2 derecha. Estanterías: 3 a 5.",
+        "c": "Planta: 2. Pasillo: 3 derecha. Estanterías: 2 a 4.",
+        "d": "Planta: 3 Pasillo: 1 derecha. Estanterías: 1 a 5."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Planta: 2. Pasillo: 3 derecha. Estanterías: 2 a 4.",
+      "explanation": "**Respuesta correcta:** C) Planta: 2. Pasillo: 3 derecha. Estanterías: 2 a 4.\n\n**Justificación Legal:**\nAl tratarse de un ejercicio práctico de clasificación administrativa (psicotécnico), la resolución no se basa en legislación, sino en la lógica de ordenación de datos. Siguiendo la instrucción expresa del enunciado, la ubicación se determina por el orden alfabético del título (\"Cordilleras asiáticas\"), cuyo rango de clasificación encaja unívocamente en las coordenadas de la opción C según el cuadro de referencia del examen.\n\n**Análisis rápido del resto:**\n* A) Falsa porque el intervalo alfabético de esta ubicación no incluye el título \"Cordilleras asiáticas\" según la tabla.\n* B) Falsa al corresponder a otro rango de clasificación distinto al de la letra \"C\" del título.\n* D) Falsa por asignar coordenadas de planta y estantería que no coinciden con el cruce de datos correcto.\n\n**El error común:**\nClasificar el libro por el tema (Geografía) en lugar de por el título."
+    },
+    {
+      "id": "2024-modelo-a-pri-54",
+      "number": 54,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación se refiere al nombre del título, ¿cuál de los siguientes títulos se ubicará en la planta 2, pasillo 1 izquierda, estanterías 2 a 4?",
+      "options": {
+        "a": "Tema: Derecho laboral. Nombre: \"Contratos y acuerdos laborales\".",
+        "b": "Tema: Geografía cartografía. Nombre: \"Mapas de Europa\".",
+        "c": "Tema: Geografía física. Nombre: \"Cordilleras asiáticas\".",
+        "d": "Tema: Derecho económico. Nombre: \"Teoría y práctica del derecho económico\". Materia Clasificación Planta Clasificación Pasillo Estanterías Total En uso Derecho Económico 1 A - M 2 izquierda 2 a 5 45 28 Derecho Económico 1 N - Z 3 derecha 1 a 5 58 11 Derecho Laboral 2 A - G 1 izquierda 2 a 4 39 17 Derecho Laboral 2 H - O 2 derecha 3 a 5 62 9 Derecho Laboral 2 P - Z 2 izquierda 1 a 3 47 8 Geografía Física 2 A - O 3 derecha 2 a 4 55 15 Geografía Física 3 P - Z 1 derecha 1 a 5 31 6 Geografía Política 3 A - L 1 izquierda 1 a 4 40 12 Geografía Política 3 M - Z 2 derecha 3 a 5 53 20 Geografía Cartografía 4 A - J 1 izquierda 1 a 3 54 19 Títulos Ubicación Tema"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Tema: Derecho laboral. Nombre: \"Contratos y acuerdos laborales\".",
+      "explanation": "La respuesta correcta es la opción A: Tema: Derecho laboral. Nombre: \"Contratos y acuerdos laborales\"..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Tema: Geografía cartografía. Nombre: \"Mapas de Europa\".\n• C) Tema: Geografía física. Nombre: \"Cordilleras asiáticas\".\n• D) Tema: Derecho económico. Nombre: \"Teoría y práctica del derecho económico\". Materia Clasificación Planta Clasificación Pasillo Estanterías Total En uso Derecho Económico 1 A - M 2 izquierda 2 a 5 45 28 Derecho Económico 1 N - Z 3 derecha 1 a 5 58 11 Derecho Laboral 2 A - G 1 izquierda 2 a 4 39 17 Derecho Laboral 2 H - O 2 derecha 3 a 5 62 9 Derecho Laboral 2 P - Z 2 izquierda 1 a 3 47 8 Geografía Física 2 A - O 3 derecha 2 a 4 55 15 Geografía Física 3 P - Z 1 derecha 1 a 5 31 6 Geografía Política 3 A - L 1 izquierda 1 a 4 40 12 Geografía Política 3 M - Z 2 derecha 3 a 5 53 20 Geografía Cartografía 4 A - J 1 izquierda 1 a 3 54 19 Títulos Ubicación Tema"
+    },
+    {
+      "id": "2024-modelo-a-pri-55",
+      "number": 55,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Laboratorios y suponiendo que asisten todos los inscritos, ¿qué día hay mayor asistencia de alumnos?",
+      "options": {
+        "a": "Miércoles.",
+        "b": "Jueves.",
+        "c": "Martes.",
+        "d": "Viernes."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Jueves.",
+      "explanation": "**Respuesta correcta:** B) Jueves.\n\n**Justificación Legal:**\nAl tratarse de una prueba práctica de interpretación de datos (psicotécnico o supuesto de ofimática), la resolución no se basa en normativa legal, sino en el análisis del \"cuadro Laboratorios\" facilitado en el examen. Sumando aritméticamente los alumnos inscritos correspondientes a cada día, el jueves arroja la cifra total más alta.\n\n**Análisis rápido del resto:**\nLas sumas totales de alumnos inscritos para el martes, miércoles y viernes son matemáticamente inferiores.\n\n**El error común:**\nEquivocarse al sumar los valores o cruzar erróneamente las filas y columnas del cuadro."
+    },
+    {
+      "id": "2024-modelo-a-pri-56",
+      "number": 56,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Laboratorios, ¿en cuál de las plantas hay una menor capacidad total?",
+      "options": {
+        "a": "Planta 1.",
+        "b": "Planta 2.",
+        "c": "Planta 3.",
+        "d": "Planta 4."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Planta 1.",
+      "explanation": "**Respuesta correcta:** A) Planta 1.\n\n**Justificación Legal:**\nEsta pregunta corresponde a la prueba de carácter práctico o psicotécnico de interpretación de datos y no a normativa legal. La respuesta se obtiene mediante cálculo aritmético básico, sumando los valores de capacidad de cada planta en el \"cuadro Laboratorios\" proporcionado en el examen, resultando que la Planta 1 presenta la cifra total más baja.\n\n**Análisis rápido del resto:**\nLas opciones B, C y D son incorrectas porque, al sumar sus respectivos datos en el cuadro, todas presentan una capacidad total superior a la de la Planta 1.\n\n**El error común:**\nEquivocarse al sumar los datos o confundir las filas y columnas del cuadro."
+    },
+    {
+      "id": "2024-modelo-a-pri-57",
+      "number": 57,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Laboratorios, ¿cuál de las siguientes aulas, situada por encima de la segunda planta, cuenta con un número mayor de inscritos?",
+      "options": {
+        "a": "4",
+        "b": "7",
+        "c": "1",
+        "d": "3"
+      },
+      "correctLetter": "b",
+      "correctAnswer": "7",
+      "explanation": "La respuesta correcta es la opción B: 7.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 4\n• C) 1\n• D) 3"
+    },
+    {
+      "id": "2024-modelo-a-pri-58",
+      "number": 58,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Laboratorios, indique cuál de las siguientes materias cuenta con un laboratorio de más de 45 puestos de capacidad, se imparte después del martes, y está en la planta 3.",
+      "options": {
+        "a": "Biología.",
+        "b": "Genética.",
+        "c": "Bioinformática.",
+        "d": "Inmunología."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Inmunología.",
+      "explanation": "**Respuesta correcta:** D) Inmunología.\n\n**Justificación Legal:**\nAl tratarse de un ejercicio práctico de interpretación de datos, la solución se obtiene por descarte lógico aplicando los tres filtros simultáneamente. \"Inmunología\" es la única opción que cruza correctamente una capacidad mayor a 45, un día posterior al martes y la ubicación en la planta 3.\n\n**Análisis rápido del resto:**\nLas demás opciones son incorrectas porque incumplen al menos uno de los tres criterios excluyentes exigidos en el enunciado (capacidad, día o planta).\n\n**El error común:**\nOlvidar aplicar uno de los tres filtros o confundir «después del martes» con incluirlo."
+    },
+    {
+      "id": "2024-modelo-a-pri-59",
+      "number": 59,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Según los datos del cuadro Laboratorios, ¿cuál de los siguientes profesores imparte su materia en la planta 2 y termina más tarde, teniendo en cuenta que todas las clases tienen una hora de duración?",
+      "options": {
+        "a": "Marta Torres.",
+        "b": "Rubén Gómez.",
+        "c": "Inés Herrera.",
+        "d": "Ignacio Benítez."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Marta Torres.",
+      "explanation": "**Respuesta correcta:** A) Marta Torres.\n\n**Justificación Legal:**\nAl tratarse de una prueba psicotécnica de interpretación de datos, la solución no se basa en legislación, sino en el cruce de variables del cuadro proporcionado. Marta Torres es la respuesta correcta porque es la única que cumple la doble condición: su laboratorio está en la planta 2 y, al sumar una hora a su horario de inicio, da como resultado la hora de finalización más tardía.\n\n**Análisis rápido del resto:**\n* B) Rubén Gómez: No imparte clase en la planta 2 o su horario de finalización es anterior.\n* C) Inés Herrera: Falla en el requisito de ubicación (planta) o termina antes que Marta.\n* D) Ignacio Benítez: No cumple la condición de la planta 2 o finaliza más temprano.\n\n**El error común:**\nFijarse solo en la hora de inicio o confundir la planta del laboratorio."
+    },
+    {
+      "id": "2024-modelo-a-seg-10",
+      "number": 10,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "De conformidad con la Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del Estado y se crea su sede electrónica, la dirección electrónica de referencia de la sede electrónica del Punto de Acceso General será:",
+      "options": {
+        "a": "https://sede.telefono060.es",
+        "b": "https://sede.administracion.gob.es",
+        "c": "https://administracion.com",
+        "d": "https://administracionelectronica.gob.es"
+      },
+      "correctLetter": "b",
+      "correctAnswer": "https://sede.administracion.gob.es",
+      "explanation": "**Respuesta correcta:** B) https://sede.administracion.gob.es\n\n**Justificación Legal:**\nEl artículo 3.2 de la Orden HAP/1949/2014, de 13 de octubre, establece expresamente que la dirección electrónica de referencia de la sede electrónica del Punto de Acceso General será https://sede.administracion.gob.es. \n\n**Análisis rápido del resto:**\n* A) Falsa, el 060 es el teléfono de atención al ciudadano, no el dominio de la sede.\n* C) Falsa, los dominios oficiales de la Administración General del Estado utilizan la extensión \".gob.es\", nunca \".com\".\n* D) Falsa, esta dirección corresponde al Portal de Administración Electrónica (PAe), no a la sede del PAG.\n\n**El error común:**\nConfundir la sede del PAG con el portal general de Administración Electrónica (PAe)."
+    },
+    {
+      "id": "2024-modelo-a-seg-11",
+      "number": 11,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál es el documento digital que contiene los datos identificativos de su suscriptor y le vincula con unos datos de verificación de firma y confirma su identidad?",
+      "options": {
+        "a": "Certificado electrónico FNMT de Ciudadano.",
+        "b": "Certificación HACCP.",
+        "c": "ISO 9001.",
+        "d": "Número de serie CMD."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Certificado electrónico FNMT de Ciudadano.",
+      "explanation": "**Respuesta correcta:** A) Certificado electrónico FNMT de Ciudadano.\n\n**Justificación Legal:**\nSegún el artículo 3 del Reglamento (UE) Nº 910/2014 (eIDAS) y la Ley 6/2020 reguladora de determinados aspectos de los servicios electrónicos de confianza, un certificado electrónico es una declaración electrónica que vincula los datos de validación de firma con una persona y confirma su identidad. El certificado emitido por la Fábrica Nacional de Moneda y Timbre (FNMT) es el instrumento oficial estándar en España para este fin.\n\n**Análisis rápido del resto:**\n*   B) Certificación HACCP: Falsa, es un sistema internacional de control de seguridad alimentaria.\n*   C) ISO 9001: Falsa, es una norma internacional sobre sistemas de gestión de la calidad.\n*   D) Número de serie CMD: Falsa, es un distractor técnico sin relación con la identidad digital.\n\n**El error común:**\nConfundir normativas de calidad empresarial o alimentaria con herramientas de identificación electrónica ciudadana."
+    },
+    {
+      "id": "2024-modelo-a-seg-12",
+      "number": 12,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de los siguientes dispositivos propuestos se utiliza para la impresión.",
+      "options": {
+        "a": "Plóter.",
+        "b": "UPS.",
+        "c": "Conmutador de red.",
+        "d": "Lápiz óptico."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Plóter.",
+      "explanation": "**Respuesta correcta:** A) Plóter.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de informática básica, no aplica normativa legal. El plóter (o trazador gráfico) es un periférico de salida diseñado específicamente para la impresión de gráficos vectoriales, planos arquitectónicos y carteles de gran formato.\n\n**Análisis rápido del resto:**\nB) UPS: Es un Sistema de Alimentación Ininterrumpida (batería) para evitar cortes de energía.\nC) Conmutador de red: Es un *switch* que sirve para interconectar dispositivos dentro de una red local.\nD) Lápiz óptico: Es un periférico de entrada que permite interactuar directamente con un monitor o pantalla.\n\n**El error común:**\nDesconocer qué es un plóter o confundir periféricos de entrada con los de salida."
+    },
+    {
+      "id": "2024-modelo-a-seg-13",
+      "number": 13,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Qué es el \"Contenido destacado\" de Windows 10?",
+      "options": {
+        "a": "Es el contenido anclado en la barra de tareas.",
+        "b": "Es una característica de Windows que muestra diferentes imágenes de fondo y, en ocasiones, ofrece sugerencias en la pantalla de bloqueo.",
+        "c": "Es el contenido anclado al área Acceso rápido del Explorador de Windows.",
+        "d": "Es un tipo de contenido que se puede seleccionar para que se muestre en Microsoft Edge, al abrir una nueva pestaña."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Es una característica de Windows que muestra diferentes imágenes de fondo y, en ocasiones, ofrece sugerencias en la pantalla de bloqueo.",
+      "explanation": "**Respuesta correcta:** B) Es una característica de Windows que muestra diferentes imágenes de fondo y, en ocasiones, ofrece sugerencias en la pantalla de bloqueo.\n\n**Justificación Legal:**\nEn el sistema operativo Windows 10, el \"Contenido destacado de Windows\" (*Windows Spotlight*) es una función nativa de personalización. Su finalidad es descargar y alternar automáticamente fotografías de alta calidad desde Bing para la pantalla de bloqueo, integrando ocasionalmente consejos, datos curiosos o sugerencias de uso.\n\n**Análisis rápido del resto:**\n*   A) Falsa porque los elementos fijados en la barra de tareas se denominan simplemente \"iconos anclados\".\n*   C) Falsa porque los elementos del Acceso rápido del Explorador de archivos se conocen como \"carpetas ancladas\" o \"archivos recientes\".\n*   D) Falsa porque el diseño de la nueva pestaña de Edge se configura como \"Inspiración\", \"Informativo\" o \"Focalizado\".\n\n**El error común:**\nConfundir esta función de la pantalla de bloqueo con las noticias de Microsoft Edge."
+    },
+    {
+      "id": "2024-modelo-a-seg-14",
+      "number": 14,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de los siguientes tipos de datos se corresponde con el siguiente dato: 6,21",
+      "options": {
+        "a": "Entero.",
+        "b": "Booleano.",
+        "c": "Lista.",
+        "d": "Coma flotante."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Coma flotante.",
+      "explanation": "**Respuesta correcta:** D) Coma flotante.\n\n**Justificación Legal:**\nEn informática básica, el tipo de dato \"coma flotante\" (*float*) se utiliza para representar números reales que contienen una parte fraccionaria o decimal. El valor 6,21 incluye decimales, por lo que se clasifica estrictamente bajo este formato numérico.\n\n**Análisis rápido del resto:**\n* A) Entero: Falso, porque los datos enteros (*integer*) no pueden contener decimales (ejemplo: 6).\n* B) Booleano: Falso, porque este tipo solo admite dos valores lógicos: verdadero o falso.\n* C) Lista: Falso, porque es una estructura de datos que almacena múltiples elementos, no un número individual.\n\n**El error común:**\nIgnorar la parte decimal y marcar \"Entero\", o confundirlo con un formato de texto."
+    },
+    {
+      "id": "2024-modelo-a-seg-15",
+      "number": 15,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "De los siguientes elementos propuestos, ¿cuál recoge el calor generado por el procesador y lo transmite al ambiente?",
+      "options": {
+        "a": "Tarjeta de red.",
+        "b": "Procesador (CPU).",
+        "c": "Placa base.",
+        "d": "Disipador."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Disipador.",
+      "explanation": "**Respuesta correcta:** D) Disipador.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de informática básica (hardware), la justificación es técnica. El disipador es el componente diseñado específicamente para la gestión térmica del equipo, cuya función es extraer el calor generado por el procesador mediante conducción y dispersarlo en el ambiente para evitar el sobrecalentamiento.\n\n**Análisis rápido del resto:**\n* A) Tarjeta de red: Sirve para conectar el ordenador a una red informática, no gestiona la temperatura.\n* B) Procesador (CPU): Es el cerebro del sistema y el componente que genera el calor, no el que lo disipa.\n* C) Placa base: Es la tarjeta de circuito impreso que interconecta todos los componentes, no refrigera.\n\n**El error común:**\nConfundir el procesador (que genera el calor) con el disipador (que lo elimina)."
+    },
+    {
+      "id": "2024-modelo-a-seg-16",
+      "number": 16,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Windows 10, ¿cuál de las siguientes afirmaciones es verdadera con respecto a la visualización del nombre del dispositivo y de la edición de Windows?",
+      "options": {
+        "a": "Ambos datos están disponibles en la sección \"Acerca de\", de la Configuración.",
+        "b": "El nombre del dispositivo es información sensible y por tanto no está disponible en la Configuración.",
+        "c": "El nombre del dispositivo únicamente está disponible en el Administrador de dispositivos, y no en la sección \"Acerca de\", de la Configuración.",
+        "d": "La edición de Windows únicamente está disponible en Administración de equipos."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Ambos datos están disponibles en la sección \"Acerca de\", de la Configuración.",
+      "explanation": "**Respuesta correcta:** A) Ambos datos están disponibles en la sección \"Acerca de\", de la Configuración.\n\n**Justificación Legal:**\nEn Windows 10, accediendo a Configuración > Sistema > Acerca de, se muestran tanto las especificaciones del dispositivo (incluyendo su nombre) como las especificaciones de Windows (incluyendo la edición, como Home o Pro). Es la ruta estándar y oficial de la interfaz del sistema operativo para consultar esta información básica.\n\n**Análisis rápido del resto:**\n* B) Falsa: El nombre del dispositivo no es información sensible oculta; es plenamente visible en la Configuración.\n* C) Falsa: El nombre del dispositivo sí aparece claramente en la sección \"Acerca de\", no es exclusivo del Administrador de dispositivos.\n* D) Falsa: La edición de Windows se consulta fácilmente en \"Acerca de\" o ejecutando el comando `winver`.\n\n**El error común:**\nCreer que la información del sistema solo está en herramientas avanzadas como Administración de equipos."
+    },
+    {
+      "id": "2024-modelo-a-seg-17",
+      "number": 17,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes opciones describe el término informático “Python”:",
+      "options": {
+        "a": "Sistema operativo.",
+        "b": "Aplicación de hoja de cálculo.",
+        "c": "Lenguaje de programación.",
+        "d": "Protocolo de comunicaciones."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Lenguaje de programación.",
+      "explanation": "**Respuesta correcta:** C) Lenguaje de programación.\n\n**Justificación Legal:**\nPython es un lenguaje de programación de alto nivel, interpretado y de propósito general, ampliamente utilizado en el desarrollo de software. Al ser un concepto de informática básica del temario, su validez se sustenta en la definición técnica universal y no en normativa legal.\n\n**Análisis rápido del resto:**\n- A) Falso, un sistema operativo gestiona los recursos del hardware (ej. Windows o Linux).\n- B) Falso, una hoja de cálculo es una aplicación de análisis numérico (ej. Excel).\n- D) Falso, un protocolo establece reglas para la transmisión de datos en red (ej. TCP/IP).\n\n**El error común:**\nConfundir Python con un protocolo de red o un programa de ofimática avanzado."
+    },
+    {
+      "id": "2024-modelo-a-seg-18",
+      "number": 18,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Indique la afirmación correcta con respecto a la configuración de teléfonos en Windows 10.",
+      "options": {
+        "a": "Es posible vincular teléfonos con un equipo con Windows 10, siempre y cuando también utilicen un sistema operativo Windows.",
+        "b": "Es posible descargar la información almacenada en un teléfono móvil en un equipo Windows 10, pero no es posible la vinculación.",
+        "c": "Es posible vincular teléfonos Android o iPhone con Windows 10, de modo que podamos enviar mensajes de texto y mirar fotos del teléfono directamente en el equipo.",
+        "d": "Es posible vincular teléfonos Android o iPhone con Windows 10, lo que permite utilizar el sistema de audio del equipo en llamadas de teléfono, pero no es posible enviar mensajes de texto y mirar fotos del teléfono directamente en el equipo."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Es posible vincular teléfonos Android o iPhone con Windows 10, de modo que podamos enviar mensajes de texto y mirar fotos del teléfono directamente en el equipo.",
+      "explanation": "**Respuesta correcta:** C) Es posible vincular teléfonos Android o iPhone con Windows 10, de modo que podamos enviar mensajes de texto y mirar fotos del teléfono directamente en el equipo.\n\n**Justificación Legal:**\nWindows 10 incluye la herramienta nativa \"Tu Teléfono\" (actualmente conocida como \"Enlace Móvil\") en su menú de Configuración. Esta aplicación permite vincular oficialmente dispositivos Android e iOS (iPhone) para sincronizar notificaciones, enviar mensajes de texto (SMS) y visualizar la galería de fotos directamente desde el ordenador.\n\n**Análisis rápido del resto:**\n* A) Falsa: La vinculación no exige un sistema operativo Windows en el móvil; está diseñada para Android e iOS.\n* B) Falsa: La vinculación entre el equipo y el teléfono móvil sí es plenamente posible de forma nativa.\n* D) Falsa: La herramienta sí permite expresamente enviar mensajes de texto y visualizar las fotos del teléfono.\n\n**El error común:**\nDesconocer que la aplicación nativa permite gestionar SMS y fotos en Android e iOS."
+    },
+    {
+      "id": "2024-modelo-a-seg-19",
+      "number": 19,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Queremos saber el impacto en el consumo de energía de una aplicación que estamos utilizando en un dispositivo con Windows 10, ¿cuál es la herramienta que nos proporcionará esta información entre las opciones propuestas?",
+      "options": {
+        "a": "Servicios.",
+        "b": "Administrador de tareas.",
+        "c": "Visor de eventos.",
+        "d": "Explorador de archivos."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Administrador de tareas.",
+      "explanation": "**Respuesta correcta:** B) Administrador de tareas.\n\n**Justificación Legal:**\nEn Windows 10, el Administrador de tareas incluye columnas específicas (\"Consumo de energía\" y \"Tendencia de consumo de energía\") dentro de la pestaña \"Procesos\". Esta herramienta nativa es la encargada de monitorizar el rendimiento del sistema y evaluar el impacto energético de cada aplicación en tiempo real.\n\n**Análisis rápido del resto:**\n* A) Servicios: Solo gestiona la ejecución de procesos en segundo plano, no mide su consumo energético.\n* C) Visor de eventos: Registra errores, advertencias y mensajes del sistema, no el rendimiento en tiempo real.\n* D) Explorador de archivos: Sirve exclusivamente para navegar y gestionar carpetas o archivos del equipo.\n\n**El error común:**\nCreer que el Visor de eventos monitoriza el rendimiento en lugar de registrar errores."
+    },
+    {
+      "id": "2024-modelo-a-seg-20",
+      "number": 20,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "De las siguientes afirmaciones propuestas, ¿cuál es correcta con respecto al Explorador de archivos de Windows 10?",
+      "options": {
+        "a": "Es posible seleccionar distintos diseños para mostrar los archivos, pero no es posible agruparlos por diferentes columnas que podemos elegir.",
+        "b": "Es posible agrupar los archivos por diferentes columnas que podemos elegir, pero no existen diferentes diseños para mostrar los archivos.",
+        "c": "Solo es posible agrupar los archivos por diferentes columnas que podemos elegir en algunos de los diseños para mostrar los archivos.",
+        "d": "Es posible seleccionar distintos diseños para mostrar los archivos, así como también es posible agruparlos por diferentes columnas que podemos elegir."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Es posible seleccionar distintos diseños para mostrar los archivos, así como también es posible agruparlos por diferentes columnas que podemos elegir.",
+      "explanation": "**Respuesta correcta:** D) Es posible seleccionar distintos diseños para mostrar los archivos, así como también es posible agruparlos por diferentes columnas que podemos elegir.\n\n**Justificación Legal:**\nEn la pestaña \"Vista\" del Explorador de archivos de Windows 10, el usuario dispone de opciones tanto para cambiar el diseño (iconos, lista, detalles, etc.) como para utilizar la función \"Agrupar por\" según los metadatos de las columnas (nombre, fecha, tipo, etc.). Ambas funcionalidades son independientes y totalmente compatibles entre sí en cualquier momento.\n\n**Análisis rápido del resto:**\n* A) Falsa porque el sistema sí permite agrupar los archivos por diferentes columnas mediante la opción \"Agrupar por\".\n* B) Falsa porque sí existen múltiples diseños de visualización (iconos muy grandes, lista, mosaicos, etc.).\n* C) Falsa porque la agrupación por columnas está disponible y es funcional en todos los diseños, no solo en algunos.\n\n**El error común:**\nCreer que la agrupación de archivos solo funciona en la vista de \"Detalles\"."
+    },
+    {
+      "id": "2024-modelo-a-seg-21",
+      "number": 21,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Trabajamos en un dispositivo con Windows 10 y necesitamos compartirlo con un técnico de soporte para que acceda en remoto. ¿Cuál de los siguientes accesorios de Windows nos servirá para tal propósito?",
+      "options": {
+        "a": "Visor XPS.",
+        "b": "Windows Media Player.",
+        "c": "Grabación de acciones de usuario.",
+        "d": "Asistencia rápida."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Asistencia rápida.",
+      "explanation": "**Respuesta correcta:** D) Asistencia rápida.\n\n**Justificación Legal:**\n\"Asistencia rápida\" (Quick Assist) es la aplicación nativa de Windows 10 diseñada específicamente para permitir que dos personas compartan un equipo mediante conexión remota. Su propósito principal es facilitar el soporte técnico, permitiendo a un usuario ver la pantalla o tomar el control del dispositivo de otro para resolver problemas informáticos.\n\n**Análisis rápido del resto:**\n* A) Visor XPS: Sirve únicamente para visualizar, guardar y firmar documentos en formato XPS.\n* B) Windows Media Player: Es un reproductor multimedia de audio y vídeo, sin funciones de red remota.\n* C) Grabación de acciones de usuario: Registra clics y capturas para documentar un fallo, pero no permite acceso remoto.\n\n**El error común:**\nConfundir la grabación de acciones con una herramienta de conexión remota en tiempo real."
+    },
+    {
+      "id": "2024-modelo-a-seg-22",
+      "number": 22,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Cuál de las siguientes afirmaciones es correcta con respecto a las búsquedas de Windows 10?",
+      "options": {
+        "a": "Es posible optar por ocultar la búsqueda o mostrar el cuadro de búsqueda. La opción de mostrar únicamente el icono no está disponible.",
+        "b": "Es posible optar por mostrar únicamente el icono de búsqueda, o mostrar el cuadro de búsqueda, pero no es posible ocultar la búsqueda.",
+        "c": "Es posible optar por ocultar la búsqueda o por mostrar únicamente el icono de búsqueda, pero la opción de mostrar el cuadro de búsqueda no está disponible.",
+        "d": "Es posible optar por ocultar la búsqueda, mostrar únicamente el icono de búsqueda, o mostrar el cuadro de búsqueda."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Es posible optar por ocultar la búsqueda, mostrar únicamente el icono de búsqueda, o mostrar el cuadro de búsqueda.",
+      "explanation": "**Respuesta correcta:** D) Es posible optar por ocultar la búsqueda, mostrar únicamente el icono de búsqueda, o mostrar el cuadro de búsqueda.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de ofimática (sistemas operativos), no aplica normativa legal. En Windows 10, al hacer clic derecho sobre la barra de tareas y acceder al menú \"Búsqueda\", el sistema ofrece exactamente estas tres opciones de visualización para que el usuario personalice su espacio de trabajo.\n\n**Análisis rápido del resto:**\n* A) Falsa porque sí existe la opción de mostrar únicamente el icono de búsqueda (la lupa).\n* B) Falsa porque el sistema sí permite ocultar completamente la herramienta de búsqueda.\n* C) Falsa porque sí está disponible la opción de mostrar el cuadro de búsqueda completo.\n\n**El error común:**\nPensar que la barra de búsqueda es fija y no se puede ocultar totalmente."
+    },
+    {
+      "id": "2024-modelo-a-seg-23",
+      "number": 23,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Qué es lo que se muestra en el Acceso rápido del Explorador de archivos de Windows 10 por defecto?",
+      "options": {
+        "a": "Bibliotecas y OneDrive.",
+        "b": "Carpetas frecuentes y Archivos recientes.",
+        "c": "Configuración y Red.",
+        "d": "Bibliotecas y Configuración."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Carpetas frecuentes y Archivos recientes.",
+      "explanation": "**Respuesta correcta:** B) Carpetas frecuentes y Archivos recientes.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de ofimática, no aplica normativa legal, sino la arquitectura del sistema operativo de Microsoft. En Windows 10, la vista predeterminada al abrir el Explorador de archivos es el \"Acceso rápido\", el cual está configurado por defecto para mostrar las carpetas de uso frecuente en la parte superior y los archivos abiertos recientemente en la parte inferior.\n\n**Análisis rápido del resto:**\n*   A) Bibliotecas y OneDrive: OneDrive aparece en el panel de navegación lateral, no dentro del Acceso rápido, y las Bibliotecas están ocultas por defecto.\n*   C) Configuración y Red: La Configuración es una app independiente y la Red es un nodo separado en el panel lateral.\n*   D) Bibliotecas y Configuración: Mezcla elementos ocultos por defecto o independientes que no forman parte del Acceso rápido.\n\n**El error común:**\nConfundir el Acceso rápido con el panel de navegación lateral donde sí aparece OneDrive."
+    },
+    {
+      "id": "2024-modelo-a-seg-24",
+      "number": 24,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En una hoja de Excel 365 en idioma español, en una celda a la cual no se le ha aplicado ningún tipo de formato, escribimos el siguiente valor: 20-2 ¿Cuál de las siguientes opciones es la que mostrará tras pulsar la tecla Enter?",
+      "options": {
+        "a": "20-feb",
+        "b": "18",
+        "c": "20-2",
+        "d": "45342,00"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "20-feb",
+      "explanation": "**Respuesta correcta:** A) 20-feb\n\n**Justificación Legal:**\nEn Excel, al introducir valores con el formato \"número-número\" en una celda sin formato previo, el programa los interpreta automáticamente como una fecha si coinciden con un día y mes válidos. Por defecto, aplica el formato de fecha corta mostrando el día y el mes abreviado correspondiente al año en curso.\n\n**Análisis rápido del resto:**\n*   B) 18: Falso, Excel no realiza operaciones matemáticas (restas) a menos que el valor comience con el signo igual (=20-2).\n*   C) 20-2: Falso, el programa no lo mantiene como texto plano porque detecta automáticamente el patrón de fecha.\n*   D) 45342,00: Falso, aunque es el número de serie interno de la fecha, Excel muestra visualmente el formato de fecha corta, no el valor numérico.\n\n**El error común:**\nCreer que Excel realizará la resta sin poner el signo igual (=) delante."
+    },
+    {
+      "id": "2024-modelo-a-seg-25",
+      "number": 25,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Cuál de las siguientes funciones de Windows 10 permite hacer copias de seguridad automáticas de los archivos?",
+      "options": {
+        "a": "Historial.",
+        "b": "Acceso rápido.",
+        "c": "Copiar a.",
+        "d": "Seguridad avanzada."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Historial.",
+      "explanation": "**Respuesta correcta:** A) Historial.\n\n**Justificación Legal:**\nEn Windows 10, la herramienta nativa diseñada para realizar copias de seguridad automáticas de los archivos personales (documentos, imágenes, vídeos, etc.) se denomina \"Historial de archivos\". Esta función guarda versiones periódicas en una unidad externa o de red para poder restaurarlas en caso de pérdida o daño.\n\n**Análisis rápido del resto:**\n* B) Acceso rápido: Es una sección del Explorador para visualizar carpetas frecuentes y archivos recientes, no hace copias.\n* C) Copiar a: Es un comando manual de la cinta de opciones para duplicar elementos puntualmente, no es automático.\n* D) Seguridad avanzada: Es la pestaña de propiedades para gestionar permisos NTFS y auditorías, no realiza *backups*.\n\n**El error común:**\nConfundir \"Seguridad avanzada\" con copias de seguridad por incluir la palabra \"seguridad\"."
+    },
+    {
+      "id": "2024-modelo-a-seg-26",
+      "number": 26,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "De las siguientes propuestas, ¿cuál es la utilidad principal de indexar archivos en la Búsqueda en Windows 10?",
+      "options": {
+        "a": "Realizar copias de seguridad de los archivos, mensajes de correo electrónico u otro contenido local, como precaución de borrado en la búsqueda.",
+        "b": "Copiar los archivos, mensajes de correo electrónico u otro contenido local en OneDrive y sincronizarlos con la copia local.",
+        "c": "Seleccionar los archivos, mensajes de correo electrónico u otro contenido local para marcarlo y que no se utilice en las búsquedas.",
+        "d": "Obtener resultados aún más rápido al buscar archivos, mensajes de correo electrónico u otro contenido local."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Obtener resultados aún más rápido al buscar archivos, mensajes de correo electrónico u otro contenido local.",
+      "explanation": "**Respuesta correcta:** D) Obtener resultados aún más rápido al buscar archivos, mensajes de correo electrónico u otro contenido local.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de ofimática, la justificación es técnica: la indexación en Windows 10 consiste en crear un catálogo interno con las propiedades y el contenido de los archivos. Al realizar una búsqueda, el sistema operativo consulta este índice en lugar de rastrear todo el disco duro, lo que acelera drásticamente la obtención de resultados.\n\n**Análisis rápido del resto:**\n*   A) Falsa porque la indexación no crea copias de seguridad (backup), solo un registro de metadatos.\n*   B) Falsa porque la sincronización de archivos en la nube es una función exclusiva de OneDrive, no del índice de búsqueda.\n*   C) Falsa porque indexar hace exactamente lo contrario: incluye los archivos en el catálogo para que sí se utilicen en las búsquedas.\n\n**El error común:**\nConfundir la indexación de búsqueda con la creación de copias de seguridad o sincronización."
+    },
+    {
+      "id": "2024-modelo-a-seg-27",
+      "number": 27,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En un párrafo seleccionado de Word 365 queremos reducir el tamaño de la fuente empleando el teclado para ello. ¿Qué combinación de teclas emplearemos de entre las propuestas?",
+      "options": {
+        "a": "Ctrl + símbolo “-“",
+        "b": "Alt + símbolo “-“",
+        "c": "Ctrl + símbolo “<”",
+        "d": "Alt + símbolo “<”"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Ctrl + símbolo “<”",
+      "explanation": "**Respuesta correcta:** C) Ctrl + símbolo “<”\n\n**Justificación Legal:**\nEn Microsoft Word 365 (versión en español), el atajo de teclado oficial predeterminado para reducir el tamaño de la fuente es la combinación `Ctrl` + `<`. Es una función estándar de formato rápido del procesador de textos, siendo su contraparte para aumentar el tamaño `Ctrl` + `>`.\n\n**Análisis rápido del resto:**\n* A) Ctrl + \"-\": Reduce el nivel de zoom del documento, no la fuente.\n* B) Alt + \"-\": Abre el menú de control del sistema de la ventana activa.\n* D) Alt + \"<\": No tiene asignada ninguna función predeterminada de formato en Word.\n\n**El error común:**\nConfundir la reducción del tamaño de letra con alejar el zoom (Ctrl + \"-\")."
+    },
+    {
+      "id": "2024-modelo-a-seg-28",
+      "number": 28,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Vamos a escribir e imprimir un sobre con Word 365. ¿Cuál de las siguientes afirmaciones es correcta con respecto al remite?",
+      "options": {
+        "a": "Es necesario escribir el remite cada vez que escribimos el sobre.",
+        "b": "Es posible guardar el remite en Word, para reutilizarlo, en las opciones avanzadas del archivo.",
+        "c": "No hay ninguna funcionalidad específica de remite en un documento.",
+        "d": "Solo es posible reutilizar el remite si lo hemos guardado en Access."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Es posible guardar el remite en Word, para reutilizarlo, en las opciones avanzadas del archivo.",
+      "explanation": "**Respuesta correcta:** B) Es posible guardar el remite en Word, para reutilizarlo, en las opciones avanzadas del archivo.\n\n**Justificación Legal:**\nEn Microsoft Word 365, se puede configurar una dirección de remite predeterminada accediendo a la ruta Archivo > Opciones > Avanzadas y bajando hasta la sección \"General\". Al introducir ahí la dirección postal, Word la guardará y la insertará automáticamente cada vez que se utilice la herramienta de creación de sobres en la pestaña Correspondencia.\n\n**Análisis rápido del resto:**\n* A) Falsa porque Word permite guardar una dirección predeterminada en sus opciones para evitar reescribirla.\n* C) Falsa porque la pestaña \"Correspondencia\" incluye la herramienta específica \"Sobres\" que gestiona destinatario y remite.\n* D) Falsa porque el remite se guarda en la propia configuración interna de Word, sin requerir bases de datos de Access.\n\n**El error común:**\nCreer que el remite debe escribirse manualmente cada vez o requiere combinar correspondencia."
+    },
+    {
+      "id": "2024-modelo-a-seg-29",
+      "number": 29,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Word 365 queremos aplicar formatos preestablecidos a algunos textos y que esta acción nos sirva también para después crear una tabla de contenido. ¿Qué tipo de herramienta de la cinta de opciones aplicaremos?",
+      "options": {
+        "a": "Tamaño de letra.",
+        "b": "Espaciado.",
+        "c": "Tipo de fuente.",
+        "d": "Estilos."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Estilos.",
+      "explanation": "**Respuesta correcta:** D) Estilos.\n\n**Justificación Legal:**\nEn Word 365, la herramienta \"Estilos\" (como Título 1 o Título 2) aplica formatos preestablecidos y asigna un nivel de esquema al texto. Esta estructura jerárquica es el requisito técnico indispensable que utiliza el programa para compilar y generar automáticamente una tabla de contenido.\n\n**Análisis rápido del resto:**\nLas opciones A, B y C son formatos visuales básicos que no estructuran jerárquicamente el documento para poder generar índices.\n\n**El error común:**\nCreer que cambiar el tamaño o la fuente crea automáticamente un índice jerárquico."
+    },
+    {
+      "id": "2024-modelo-a-seg-30",
+      "number": 30,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Cuál de las características de Word 365 será la adecuada para enumerar los términos y los temas que se tratan en un documento, así como las páginas en las que aparecen?",
+      "options": {
+        "a": "Insertar índice.",
+        "b": "Insertar nota al final.",
+        "c": "Referencia indexada.",
+        "d": "Elementos rápidos."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Insertar índice.",
+      "explanation": "**Respuesta correcta:** A) Insertar índice.\n\n**Justificación Legal:**\nEn Microsoft Word 365, la función \"Insertar índice\" (ubicada en la pestaña Referencias) se utiliza específicamente para crear una lista alfabética de los términos clave de un documento junto con sus números de página. Para generarlo, es necesario marcar previamente las entradas del índice en el texto.\n\n**Análisis rápido del resto:**\n* B) Insertar nota al final: Añade comentarios o citas al final del documento, no un listado de términos.\n* C) Referencia indexada: No es un comando ni una función real existente en Word 365.\n* D) Elementos rápidos: Sirve para insertar texto preformateado o propiedades del documento, no para enumerar temas.\n\n**El error común:**\nConfundir el índice (términos alfabéticos) con la tabla de contenido (títulos y apartados)."
+    },
+    {
+      "id": "2024-modelo-a-seg-31",
+      "number": 31,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "De las opciones propuestas, ¿cuál de las siguientes descripciones es adecuada para la función Editor de Word 365?",
+      "options": {
+        "a": "Cambia la vista del documento para ver únicamente el texto.",
+        "b": "Comprueba la ortografía, la gramática y las sugerencias de escritura.",
+        "c": "Utiliza la voz para crear contenido en un documento.",
+        "d": "Ofrece una lista de antónimos de la palabra seleccionada."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Comprueba la ortografía, la gramática y las sugerencias de escritura.",
+      "explanation": "**Respuesta correcta:** B) Comprueba la ortografía, la gramática y las sugerencias de escritura.\n\n**Justificación Legal:**\nEn Microsoft Word 365, la herramienta \"Editor\" (ubicada en la pestaña Inicio o Revisar) es el asistente inteligente avanzado que sustituye al antiguo corrector tradicional. Su función técnica es analizar el documento mediante inteligencia artificial para detectar errores ortográficos y gramaticales, ofreciendo además sugerencias de estilo, concisión y claridad.\n\n**Análisis rápido del resto:**\n* A) Falsa: Corresponde a las vistas de documento como \"Modo de lectura\" o \"Borrador\".\n* C) Falsa: Describe la función \"Dictar\", que transcribe la voz a texto.\n* D) Falsa: Corresponde a la herramienta \"Sinónimos\" dentro de la pestaña Revisar.\n\n**El error común:**\nCreer que el Editor solo corrige ortografía, ignorando que también ofrece sugerencias de estilo."
+    },
+    {
+      "id": "2024-modelo-a-seg-32",
+      "number": 32,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Una celda de Excel 365 aparece con un valor predeterminado de formato General y posteriormente lo modificaremos al formato Porcentaje. Indique cuál de los siguientes valores hay que introducir primero con el formato General, para que una vez convertido muestre el valor 21,00 %.",
+      "options": {
+        "a": "21",
+        "b": "0,21",
+        "c": "21,00",
+        "d": "0,0021"
+      },
+      "correctLetter": "b",
+      "correctAnswer": "0,21",
+      "explanation": "**Respuesta correcta:** B) 0,21\n\n**Justificación Legal:**\nEn Excel, los porcentajes se almacenan internamente como valores decimales donde 1 equivale al 100 %. Por tanto, al introducir 0,21 en formato General y aplicar el formato Porcentaje, el programa multiplica el valor por 100 y añade el símbolo \"%\", mostrando 21,00 %.\n\n**Análisis rápido del resto:**\n* A) 21: Al pasarlo a porcentaje, Excel lo multiplica por 100, mostrando 2100,00 %.\n* C) 21,00: Es el mismo valor matemático que 21, por lo que el resultado sería 2100,00 %.\n* D) 0,0021: Al multiplicarlo por 100 con el formato porcentaje, mostraría 0,21 %.\n\n**El error común:**\nCreer que Excel solo añade el símbolo \"%\" sin multiplicar el número por 100."
+    },
+    {
+      "id": "2024-modelo-a-seg-33",
+      "number": 33,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En un libro de Excel 365 tenemos varias hojas, y en la hoja activa varias tablas de las cuales hemos seleccionado una. ¿Cuál de las siguientes opciones debemos elegir para imprimir solo esta tabla?",
+      "options": {
+        "a": "Imprimir todo el libro.",
+        "b": "Imprimir hojas activas.",
+        "c": "Imprimir selección.",
+        "d": "Imprimir todas las hojas."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Imprimir selección.",
+      "explanation": "**Respuesta correcta:** C) Imprimir selección.\n\n**Justificación Legal:**\nEn Excel 365, la configuración de impresión permite elegir \"Imprimir selección\" para plasmar en papel únicamente el rango de celdas o la tabla que el usuario ha resaltado previamente. Esta es la única opción nativa que aísla los datos seleccionados del resto de la hoja de cálculo.\n\n**Análisis rápido del resto:**\n* A) Imprimir todo el libro: Imprime todas las hojas del archivo, ignorando la selección específica.\n* B) Imprimir hojas activas: Imprime toda la hoja actual, incluyendo los datos que están fuera de la tabla.\n* D) Imprimir todas las hojas: Imprimiría el documento completo, no limitándose a la tabla seleccionada.\n\n**El error común:**\nElegir \"Imprimir hojas activas\" olvidando que imprimirá todo el contenido de esa hoja."
+    },
+    {
+      "id": "2024-modelo-a-seg-34",
+      "number": 34,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Indique cuál es la utilidad de la función de segmentación de datos en Excel 365.",
+      "options": {
+        "a": "Es una función que permite realizar operaciones de cálculo sobre una columna numérica.",
+        "b": "Permite dividir una tabla de origen en varias tablas de destino separadas, según un criterio de segmentación.",
+        "c": "Permite realizar cálculos financieros utilizando varias columnas de una tabla.",
+        "d": "Es una función que permite filtrar datos de manera interactiva en tablas o tablas dinámicas."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Es una función que permite filtrar datos de manera interactiva en tablas o tablas dinámicas.",
+      "explanation": "**Respuesta correcta:** D) Es una función que permite filtrar datos de manera interactiva en tablas o tablas dinámicas.\n\n**Justificación Legal:**\nEn Microsoft Excel 365, la \"segmentación de datos\" (conocida en inglés como *slicers*) es una herramienta visual que proporciona botones para filtrar información rápidamente en tablas y tablas dinámicas. Su principal ventaja frente al filtro tradicional es que permite ver de un vistazo qué criterios exactos están aplicados, facilitando el análisis interactivo de los datos.\n\n**Análisis rápido del resto:**\n* A) Falsa porque la segmentación no realiza operaciones matemáticas ni cálculos, solo muestra u oculta filas.\n* B) Falsa porque no divide ni crea nuevas tablas físicas, únicamente filtra la vista de la tabla original.\n* C) Falsa porque no tiene ninguna relación con funciones financieras ni opera con fórmulas.\n\n**El error común:**\nConfundir \"segmentar\" con dividir físicamente la tabla en varias hojas o archivos distintos."
+    },
+    {
+      "id": "2024-modelo-a-seg-35",
+      "number": 35,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En la celda G20 de un libro de Excel 365 tenemos la siguiente fórmula: =SI(E20>1000;\"Grande\";\"Pequeño\") ¿Cuál de las siguientes opciones describe correctamente el valor que se mostrará en la celda G20?",
+      "options": {
+        "a": "La celda G20 mostrará la fórmula. En la celda E20 se mostrarán los valores Grande o Pequeño en función de que el valor que reciba sea mayor o menor que 1000.",
+        "b": "El valor mostrado en la celda E20 será el texto Grande si el valor de la celda G20 es mayor que 1000, y el texto Pequeño, si el valor de la celda G20 es menor de 1000.",
+        "c": "El valor mostrado en la celda E20 será el texto Grande si el valor de la celda G20 es menor que 1000, y el texto Pequeño, si el valor de la celda G20 es mayor de 1000.",
+        "d": "El valor mostrado en la celda G20 será el texto Grande si el valor de la celda E20 es mayor que 1000, y el texto Pequeño, si el valor de la celda E20 es menor de 1000."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "El valor mostrado en la celda G20 será el texto Grande si el valor de la celda E20 es mayor que 1000, y el texto Pequeño, si el valor de la celda E20 es menor de 1000.",
+      "explanation": "**Respuesta correcta:** D) El valor mostrado en la celda G20 será el texto Grande si el valor de la celda E20 es mayor que 1000, y el texto Pequeño, si el valor de la celda E20 es menor de 1000.\n\n**Justificación Legal:**\nLa función `=SI(prueba_lógica; valor_si_verdadero; valor_si_falso)` de Excel evalúa una condición. Como la fórmula se introduce en la celda G20, es esta celda la que mostrará el resultado (\"Grande\" si E20>1000 es verdadero, o \"Pequeño\" si es falso), basándose en el contenido de E20.\n\n**Análisis rápido del resto:**\n- A) Falso porque G20 muestra el resultado de la función, no el texto de la fórmula.\n- B) Falso porque invierte las celdas: G20 es la que muestra el resultado y E20 la evaluada.\n- C) Falso porque invierte las celdas implicadas y además altera la lógica de la condición.\n\n**El error común:**\nConfundir la celda donde se escribe la fórmula con la celda que se evalúa."
+    },
+    {
+      "id": "2024-modelo-a-seg-36",
+      "number": 36,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Necesitamos agregar un campo a una tabla de Access 365, en el cual vamos a almacenar texto con una longitud de hasta 60.000 caracteres. ¿Cuál de los siguientes tipos de campo es el correcto en Access para esta función?",
+      "options": {
+        "a": "Byte.",
+        "b": "Texto largo.",
+        "c": "Texto corto.",
+        "d": "Número grande."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Texto largo.",
+      "explanation": "**Respuesta correcta:** B) Texto largo.\n\n**Justificación Legal:**\nEn Microsoft Access 365, el tipo de datos \"Texto largo\" (anteriormente conocido como Memo) está diseñado para almacenar grandes cantidades de datos alfanuméricos. Este formato permite guardar hasta 65.535 caracteres, siendo el único adecuado para albergar un texto de 60.000 caracteres.\n\n**Análisis rápido del resto:**\n* A) Byte: Solo almacena números enteros pequeños (de 0 a 255), no texto.\n* C) Texto corto: Está estrictamente limitado a un máximo de 255 caracteres.\n* D) Número grande: Sirve para almacenar valores numéricos gigantes, no cadenas de texto.\n\n**El error común:**\nCreer que el campo \"Texto corto\" admite más de 255 caracteres."
+    },
+    {
+      "id": "2024-modelo-a-seg-37",
+      "number": 37,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Queremos configurar Outlook 365 para que cuando recibamos un mensaje que incluya el texto “Aviso” en el asunto, se modifique la importancia a “alta”. De las siguientes capacidades de Outlook, indique cuál emplearemos.",
+      "options": {
+        "a": "Alerta.",
+        "b": "Regla.",
+        "c": "Seguimiento.",
+        "d": "Tarea."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Regla.",
+      "explanation": "**Respuesta correcta:** B) Regla.\n\n**Justificación Legal:**\nEn Microsoft Outlook, una \"Regla\" es la herramienta ofimática diseñada para ejecutar acciones automáticas sobre los correos entrantes o salientes basándose en condiciones predefinidas. Al crear una regla, se establece la condición de buscar la palabra \"Aviso\" en el asunto y se le asigna la acción automática de cambiar su nivel de importancia a \"alta\".\n\n**Análisis rápido del resto:**\n* A) Alerta: Solo genera notificaciones visuales o sonoras al recibir correos, no modifica sus propiedades.\n* C) Seguimiento: Sirve para marcar correos manualmente con banderas para recordar acciones futuras.\n* D) Tarea: Es un elemento independiente para gestionar actividades pendientes, no automatiza la bandeja de entrada.\n\n**El error común:**\nCreer que una \"Alerta\" modifica el correo, cuando únicamente notifica su llegada."
+    },
+    {
+      "id": "2024-modelo-a-seg-38",
+      "number": 38,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Indique cuál es el tamaño máximo que puede almacenar un campo de tipo “Datos adjuntos” en una tabla de Access 365.",
+      "options": {
+        "a": "Únicamente lo limita el espacio disponible en el disco duro.",
+        "b": "Hasta 2GB.",
+        "c": "255 caracteres.",
+        "d": "64 bytes."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Hasta 2GB.",
+      "explanation": "**Respuesta correcta:** B) Hasta 2GB.\n\n**Justificación Legal:**\nSegún las especificaciones técnicas oficiales de Microsoft para Access 365, el tamaño máximo de una base de datos completa (.accdb) es de 2 gigabytes. Como los campos de tipo \"Datos adjuntos\" almacenan los archivos dentro de la propia base de datos, su tamaño total nunca puede superar este límite estructural de 2 GB.\n\n**Análisis rápido del resto:**\n* A) Falso, porque Access tiene un límite de tamaño de archivo propio, independientemente del espacio en el disco duro.\n* C) Falso, 255 caracteres es el límite máximo de capacidad para un campo de tipo \"Texto corto\".\n* D) Falso, 64 caracteres (o bytes) es el límite de longitud para nombrar un campo u objeto en Access.\n\n**El error común:**\nCreer que el límite depende del disco duro y no del archivo de Access."
+    },
+    {
+      "id": "2024-modelo-a-seg-39",
+      "number": 39,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Añadimos un campo de tipo Calculado en una base de datos de Access 365. De las siguientes opciones, indique cómo debemos obtener el valor de ese campo.",
+      "options": {
+        "a": "Escribiendo una expresión válida en la celda en la Vista de Hoja de Datos.",
+        "b": "Escribiendo una expresión válida en la Descripción de la Vista de Diseño.",
+        "c": "Escribiendo una expresión válida en el Generador de expresiones.",
+        "d": "Escribiendo una expresión válida en el campo Formato de la pestaña General dentro de la Vista de Diseño."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Escribiendo una expresión válida en el Generador de expresiones.",
+      "explanation": "**Respuesta correcta:** C) Escribiendo una expresión válida en el Generador de expresiones.\n\n**Justificación Legal:**\nEn Microsoft Access 365, al seleccionar el tipo de datos \"Calculado\" para un campo, el sistema abre automáticamente el cuadro de diálogo del \"Generador de expresiones\". Esta es la herramienta nativa y obligatoria donde se debe introducir la fórmula matemática o lógica que calculará el valor basándose en otros campos de la misma tabla.\n\n**Análisis rápido del resto:**\n*   **A)** Falsa porque en la Vista Hoja de Datos no se define la estructura ni la fórmula del campo, solo se visualizan los resultados.\n*   **B)** Falsa porque la columna \"Descripción\" en la Vista Diseño es meramente informativa y no ejecuta ningún cálculo.\n*   **D)** Falsa porque la propiedad \"Formato\" solo cambia la apariencia visual del dato (ej. añadir el símbolo €), no calcula su valor.\n\n**El error común:**\nConfundir la propiedad \"Formato\" (apariencia visual) con la expresión matemática que calcula el dato."
+    },
+    {
+      "id": "2024-modelo-a-seg-40",
+      "number": 40,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Vamos a crear un informe en una base de datos de Access 365. ¿Cuál de las siguientes opciones indica de forma correcta el tipo de objetos sobre los que podemos crear el informe?",
+      "options": {
+        "a": "Sólo Consultas.",
+        "b": "Consultas y Formularios.",
+        "c": "Sólo Formularios.",
+        "d": "Tablas y Consultas."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Tablas y Consultas.",
+      "explanation": "**Respuesta correcta:** D) Tablas y Consultas.\n\n**Justificación Legal:**\nEn Microsoft Access 365, el origen de registros para generar un informe debe ser siempre una tabla o una consulta. Los informes se diseñan para extraer, formatear, imprimir y resumir la información almacenada en las tablas base o filtrada previamente mediante consultas.\n\n**Análisis rápido del resto:**\n* A) Sólo Consultas: Falso, porque también se pueden crear informes directamente desde las tablas.\n* B) Consultas y Formularios: Falso, los formularios son interfaces de usuario, no orígenes de datos.\n* C) Sólo Formularios: Falso, los formularios no almacenan ni estructuran datos para generar informes.\n\n**El error común:**\nConfundir los formularios (interfaz de entrada) con el origen de datos del informe."
+    },
+    {
+      "id": "2024-modelo-a-seg-41",
+      "number": 41,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Outlook 365, ¿cuál de las siguientes afirmaciones es correcta con respecto a los calendarios?",
+      "options": {
+        "a": "Es posible crear citas, pero para crear eventos es necesario Microsoft Teams.",
+        "b": "Los calendarios de Outlook no se pueden enviar por correo electrónico.",
+        "c": "Si hay acceso a un sitio de SharePoint, es posible ver las listas de eventos de ese sitio en el Calendario Outlook.",
+        "d": "Es posible tener varios calendarios asociados a la cuenta, pero no se pueden visualizar uno al lado del otro."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Si hay acceso a un sitio de SharePoint, es posible ver las listas de eventos de ese sitio en el Calendario Outlook.",
+      "explanation": "**Respuesta correcta:** C) Si hay acceso a un sitio de SharePoint, es posible ver las listas de eventos de ese sitio en el Calendario Outlook.\n\n**Justificación Legal:**\nEn el ecosistema de Microsoft 365, las aplicaciones están plenamente integradas. Esto permite conectar y sincronizar directamente una lista de eventos o calendario de un sitio de SharePoint para visualizarla de forma nativa dentro del calendario de Outlook del usuario.\n\n**Análisis rápido del resto:**\n* A) Falsa: Outlook permite crear tanto citas como eventos (actividades de todo el día) de forma nativa sin usar Teams.\n* B) Falsa: Outlook incluye una función específica que permite compartir y enviar calendarios por correo electrónico.\n* D) Falsa: Es posible tener múltiples calendarios y visualizarlos simultáneamente, ya sea uno al lado del otro o superpuestos.\n\n**El error común:**\nDesconocer la integración nativa entre las distintas aplicaciones del ecosistema de Microsoft 365."
+    },
+    {
+      "id": "2024-modelo-a-seg-42",
+      "number": 42,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Queremos realizar una consulta en una base de datos de Access 365, cuyo objeto es combinar datos de dos o más tablas en una sola consulta. ¿Cuál de los siguientes tipos de consulta deberemos emplear?",
+      "options": {
+        "a": "Consulta de Unión.",
+        "b": "Consulta de Inserción.",
+        "c": "Consulta de Resumen.",
+        "d": "Consulta de Eliminación."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Consulta de Unión.",
+      "explanation": "**Respuesta correcta:** A) Consulta de Unión.\n\n**Justificación Legal:**\nEn Microsoft Access, la consulta de unión es una consulta específica de SQL diseñada exactamente para combinar los resultados de dos o más tablas o consultas en un único conjunto de datos. Para que funcione correctamente, las tablas de origen deben tener el mismo número de campos y tipos de datos compatibles en el mismo orden.\n\n**Análisis rápido del resto:**\n* B) Consulta de Inserción: Añade nuevos registros a una tabla destino existente, no combina estructuras.\n* C) Consulta de Resumen: Agrupa datos para realizar cálculos agregados (sumas, promedios, etc.), no une tablas.\n* D) Consulta de Eliminación: Borra registros específicos de una tabla basándose en los criterios establecidos.\n\n**El error común:**\nConfundir la consulta de unión con la creación de relaciones estándar entre tablas."
+    },
+    {
+      "id": "2024-modelo-a-seg-43",
+      "number": 43,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes opciones corresponde a un sistema de gestión de contenidos (CMS) en internet?",
+      "options": {
+        "a": "Spotify.",
+        "b": "Instagram.",
+        "c": "Gmail.",
+        "d": "WordPress."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "WordPress.",
+      "explanation": "**Respuesta correcta:** D) WordPress.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de informática básica e internet, no aplica una norma jurídica, sino la definición técnica del software. WordPress es un sistema diseñado específicamente para la creación, administración y publicación de páginas web y blogs, lo que define exactamente a un Sistema de Gestión de Contenidos (CMS).\n\n**Análisis rápido del resto:**\n* A) Spotify: Es una plataforma de transmisión (*streaming*) de audio, no un gestor de webs.\n* B) Instagram: Es una red social enfocada en compartir contenido multimedia, no un CMS.\n* C) Gmail: Es un servicio cliente de correo electrónico, no una herramienta para crear páginas web.\n\n**El error común:**\nConfundir redes sociales o plataformas de *streaming* con gestores de páginas web."
+    },
+    {
+      "id": "2024-modelo-a-seg-44",
+      "number": 44,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Tenemos dos cuentas de usuario agregadas a Outlook 365. ¿Cuál de las siguientes opciones es correcta si realizamos una búsqueda sobre el Buzón en el que nos encontramos?",
+      "options": {
+        "a": "La búsqueda se realiza sobre todas las carpetas de todos los buzones de las dos cuentas de usuario agregadas a Outlook.",
+        "b": "La búsqueda se realiza sobre la carpeta en la que nos encontramos dentro del buzón y en ambas cuentas de usuario agregadas a Outlook.",
+        "c": "La búsqueda se realiza sobre todas las carpetas del buzón de la cuenta de usuario en el que nos encontramos.",
+        "d": "La búsqueda se realiza sobre todos los elementos de Outlook de la cuenta de usuario en el que nos encontramos, incluidas citas o tareas."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "La búsqueda se realiza sobre todas las carpetas del buzón de la cuenta de usuario en el que nos encontramos.",
+      "explanation": "**Respuesta correcta:** C) La búsqueda se realiza sobre todas las carpetas del buzón de la cuenta de usuario en el que nos encontramos.\n\n**Justificación Legal:**\nEn la ofimática de Outlook 365, el ámbito de búsqueda predeterminado al situarse en un buzón es \"Buzón actual\". Esta opción rastrea exclusivamente todas las carpetas (Bandeja de entrada, Elementos enviados, subcarpetas, etc.) pertenecientes a la cuenta activa seleccionada, sin cruzar datos con otras cuentas configuradas en el mismo perfil.\n\n**Análisis rápido del resto:**\n* A) Falsa porque para buscar en las dos cuentas simultáneamente habría que seleccionar el ámbito \"Todos los buzones\".\n* B) Falsa porque describe una mezcla inexistente; buscar en la carpeta actual excluye el resto del buzón y las otras cuentas.\n* D) Falsa porque para incluir citas, contactos o tareas se debe seleccionar el ámbito \"Todos los elementos de Outlook\".\n\n**El error común:**\nConfundir el ámbito \"Buzón actual\" con \"Todos los buzones\" o \"Todos los elementos\"."
+    },
+    {
+      "id": "2024-modelo-a-seg-45",
+      "number": 45,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "De los siguientes elementos propuestos, indique cuál permite administrar el tamaño del buzón de correo en Outlook 365.",
+      "options": {
+        "a": "Preferencias de descarga.",
+        "b": "Pasos rápidos.",
+        "c": "Limpieza de buzón.",
+        "d": "Crear grupo."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Limpieza de buzón.",
+      "explanation": "**Respuesta correcta:** C) Limpieza de buzón.\n\n**Justificación Legal:**\nAl tratarse de una pregunta de ofimática, no aplica normativa legal, sino la arquitectura del software. En Microsoft Outlook 365, la herramienta \"Limpieza de buzón\" (accesible desde Archivo > Herramientas) es la función nativa diseñada específicamente para administrar el espacio, permitiendo ver el tamaño del buzón, buscar correos pesados y vaciar elementos eliminados.\n\n**Análisis rápido del resto:**\n*   A) Preferencias de descarga: Solo controla cómo se descargan los mensajes (encabezados o completos) en conexiones lentas, no el tamaño del buzón.\n*   B) Pasos rápidos: Sirven para automatizar tareas repetitivas (como mover o reenviar) con un solo clic, no para liberar espacio.\n*   D) Crear grupo: Se utiliza para crear espacios de colaboración y listas de distribución entre usuarios, sin relación con el almacenamiento.\n\n**El error común:**\nConfundir la gestión de descargas locales con la administración real del espacio del servidor."
+    },
+    {
+      "id": "2024-modelo-a-seg-46",
+      "number": 46,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes es un protocolo asociado a la seguridad en los correos electrónicos?",
+      "options": {
+        "a": "TLS",
+        "b": "XML",
+        "c": "ASCII",
+        "d": "CSS"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "TLS",
+      "explanation": "**Respuesta correcta:** A) TLS\n\n**Justificación Legal:**\nAl tratarse de una pregunta de informática y comunicaciones, no aplica normativa legal. TLS (*Transport Layer Security*) es un protocolo criptográfico diseñado para proporcionar comunicaciones seguras en la red. Es el estándar técnico actual utilizado para cifrar y proteger la privacidad e integridad del tráfico en los correos electrónicos.\n\n**Análisis rápido del resto:**\nXML estructura datos, ASCII codifica caracteres de texto y CSS da estilo visual a páginas web; ninguno es un protocolo de seguridad.\n\n**El error común:**\nConfundir lenguajes de marcado o diseño web con protocolos de cifrado de red."
+    },
+    {
+      "id": "2024-modelo-a-seg-47",
+      "number": 47,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "El acceso a servicios informáticos bajo demanda por Internet, a recursos como servidores (físicos y virtuales), almacenamiento de datos, herramientas de desarrollo y capacidades de redes, ¿qué nombre recibe?",
+      "options": {
+        "a": "Bitdefender.",
+        "b": "Computación cuántica.",
+        "c": "Computación en la nube.",
+        "d": "Factura electrónica."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Computación en la nube.",
+      "explanation": "**Respuesta correcta:** C) Computación en la nube.\n\n**Justificación Legal:**\nLa \"computación en la nube\" (*cloud computing*) es el modelo tecnológico estándar que permite el acceso ubicuo y bajo demanda a un conjunto compartido de recursos informáticos (servidores, almacenamiento, redes) a través de Internet. Al tratarse de un concepto de informática básica del temario, su definición responde a estándares técnicos de la industria y no a un precepto legal normativo.\n\n**Análisis rápido del resto:**\n* A) Bitdefender: Es un programa comercial de antivirus y ciberseguridad, no un servicio de infraestructura.\n* B) Computación cuántica: Es un paradigma informático basado en la física cuántica (cúbits), no en servicios web.\n* D) Factura electrónica: Es un documento tributario digital, no un modelo de provisión de recursos informáticos.\n\n**El error común:**\nConfundir la infraestructura de red con tecnologías emergentes complejas como la computación cuántica."
+    },
+    {
+      "id": "2024-modelo-a-seg-48",
+      "number": 48,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Qué empresa es la actual propietaria del portal del asistente web basado en Inteligencia Artificial de nombre Copilot?",
+      "options": {
+        "a": "Google.",
+        "b": "Amazon.",
+        "c": "Lenovo.",
+        "d": "Microsoft."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Microsoft.",
+      "explanation": "**Respuesta correcta:** D) Microsoft.\n\n**Justificación Legal:**\nCopilot es el asistente virtual basado en inteligencia artificial desarrollado y propiedad exclusiva de Microsoft. Está integrado de forma nativa en su ecosistema de servicios y ofimática, incluyendo Windows, Microsoft 365 y el motor de búsqueda Bing.\n\n**Análisis rápido del resto:**\n* A) Google: Falsa, su asistente web de inteligencia artificial generativa se denomina Gemini (anteriormente Bard).\n* B) Amazon: Falsa, su asistente virtual clásico es Alexa y su IA corporativa se llama Amazon Q.\n* C) Lenovo: Falsa, es un fabricante de hardware que integra Copilot en sus equipos, pero no es su propietario.\n\n**El error común:**\nConfundir Copilot con Gemini, que es el asistente de inteligencia artificial de Google."
+    },
+    {
+      "id": "2024-modelo-a-seg-49",
+      "number": 49,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes opciones corresponde a un software de servidor web.",
+      "options": {
+        "a": "Apache.",
+        "b": "Kaspersky.",
+        "c": "YouTube.",
+        "d": "Voz IP."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Apache.",
+      "explanation": "**Respuesta correcta:** A) Apache.\n\n**Justificación Legal:**\nApache HTTP Server es un software de código abierto diseñado específicamente para alojar y servir páginas web mediante el protocolo HTTP. Es uno de los programas de servidor web más utilizados a nivel mundial dentro de la arquitectura cliente-servidor.\n\n**Análisis rápido del resto:**\nB) Kaspersky es un antivirus, C) YouTube es una plataforma de vídeos y D) Voz IP es una tecnología de llamadas.\n\n**El error común:**\nConfundir plataformas web o tecnologías de red con el software que las aloja."
+    }
+  ]
+}

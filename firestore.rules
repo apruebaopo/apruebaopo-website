@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /waitlist_leads/{leadId} {
+      allow read: if false;
+      allow write: if false;
+    }
+  }
+}

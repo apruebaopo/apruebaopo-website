@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#fffaf0"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#ffffff" stroke="rgba(30,64,175,0.14)"/>
+  <circle cx="160" cy="170" r="58" fill="#eef6ff" stroke="#1d4ed8" stroke-width="4"/>
+  <text x="160" y="188" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="56" font-weight="800" fill="#1d4ed8">A</text>
+  <text x="250" y="170" font-family="Inter,system-ui,sans-serif" font-size="52" font-weight="800" fill="#1d4ed8">ApruebaOPO</text>
+  <text x="100" y="290" font-family="Inter,system-ui,sans-serif" font-size="34" fill="#102033">�Te lo sabes� pero fallas en el examen?</text>
+  <text x="100" y="345" font-family="Inter,system-ui,sans-serif" font-size="24" fill="#64748b">Espa�a � Auxiliar AGE C2 � Casi 13.000 recursos</text>
+  <rect x="100" y="390" width="340" height="56" rx="12" fill="#f4b400"/>
+  <text x="270" y="426" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="600" fill="#1a1208">Probar examen oficial gratis</text>
+  <rect x="460" y="390" width="340" height="56" rx="12" fill="#1d4ed8"/>
+  <text x="630" y="426" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="600" fill="#ffffff">Reservar acceso anticipado</text>
+</svg>

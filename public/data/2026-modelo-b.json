@@ -1,0 +1,1457 @@
+{
+  "id": "2026-modelo-b",
+  "year": "2026",
+  "modelo": "B",
+  "title": "Examen 2026 — Modelo B",
+  "subtitle": "Auxiliar Administrativo AGE — Convocatoria 2025",
+  "keyType": "provisional",
+  "questionCount": 90,
+  "scoring": {
+    "correct": 1,
+    "incorrect": -0.25,
+    "blank": 0,
+    "description": "+1 acierto, −0,25 error, en blanco 0 puntos"
+  },
+  "questions": [
+    {
+      "id": "2026-modelo-b-pri-10",
+      "number": 10,
+      "part": "Primera parte",
+      "topic": "Ley 50/1997",
+      "text": "¿Cómo se lleva a cabo el nombramiento de los Secretarios de Estado conforme al artículo 15 de la Ley 50/1997, de 27 de noviembre, del Gobierno?",
+      "options": {
+        "a": "Por el Congreso de los Diputados, a propuesta del Presidente del Gobierno.",
+        "b": "Por el Rey, a propuesta del Presidente del Gobierno.",
+        "c": "Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno o del miembro del Gobierno a cuyo Departamento pertenezcan.",
+        "d": "Por Orden Ministerial, previo conocimiento del Consejo de Ministros."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno o del miembro del Gobierno a cuyo Departamento pertenezcan.",
+      "explanation": "La respuesta correcta es la opción C: Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno o del miembro del Gobierno a cuyo Departamento pertenezcan..\nTema: Ley 50/1997. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Por el Congreso de los Diputados, a propuesta del Presidente del Gobierno.\n• B) Por el Rey, a propuesta del Presidente del Gobierno.\n• D) Por Orden Ministerial, previo conocimiento del Consejo de Ministros."
+    },
+    {
+      "id": "2026-modelo-b-pri-11",
+      "number": 11,
+      "part": "Primera parte",
+      "topic": "Ley 40/2015",
+      "text": "Señale la afirmación correcta sobre los Delegados del Gobierno en las Comunidades Autónomas, según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+      "options": {
+        "a": "Serán nombrados y separados por Real Decreto del Presidente del Gobierno.",
+        "b": "Son órganos directivos con rango de Subsecretario que dependen orgánicamente del Ministerio competente por razón de la materia.",
+        "c": "Tienen la condición de alto cargo.",
+        "d": "Representan ordinariamente al Estado en el territorio de la respectiva Comunidad Autónoma."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Tienen la condición de alto cargo.",
+      "explanation": "La respuesta correcta es la opción C: Tienen la condición de alto cargo..\nTema: Ley 40/2015. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Serán nombrados y separados por Real Decreto del Presidente del Gobierno.\n• B) Son órganos directivos con rango de Subsecretario que dependen orgánicamente del Ministerio competente por razón de la materia.\n• D) Representan ordinariamente al Estado en el territorio de la respectiva Comunidad Autónoma."
+    },
+    {
+      "id": "2026-modelo-b-pri-12",
+      "number": 12,
+      "part": "Primera parte",
+      "topic": "Ley 19/2013",
+      "text": "¿Cómo se pueden recurrir las resoluciones dictadas en materia de acceso a la información pública conforme a la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno?",
+      "options": {
+        "a": "Mediante recurso de alzada.",
+        "b": "Mediante recurso potestativo de reposición.",
+        "c": "Mediante recurso contencioso administrativo.",
+        "d": "Mediante reclamación previa preceptiva ante el Consejo de Transparencia y Buen Gobierno."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Mediante recurso contencioso administrativo.",
+      "explanation": "La respuesta correcta es la opción C: Mediante recurso contencioso administrativo..\nTema: Ley 19/2013. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Mediante recurso de alzada.\n• B) Mediante recurso potestativo de reposición.\n• D) Mediante reclamación previa preceptiva ante el Consejo de Transparencia y Buen Gobierno."
+    },
+    {
+      "id": "2026-modelo-b-pri-13",
+      "number": 13,
+      "part": "Primera parte",
+      "topic": "Régimen Local",
+      "text": "Señale cuál de los siguientes NO es un elemento del Municipio, según lo dispuesto en el artículo 11 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:",
+      "options": {
+        "a": "La organización.",
+        "b": "La denominación.",
+        "c": "El territorio.",
+        "d": "La población."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "La denominación.",
+      "explanation": "La respuesta correcta es la opción B: La denominación..\nTema: Régimen Local. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) La organización.\n• C) El territorio.\n• D) La población."
+    },
+    {
+      "id": "2026-modelo-b-pri-14",
+      "number": 14,
+      "part": "Primera parte",
+      "topic": "Ley 40/2015",
+      "text": "Señale, de entre las siguientes funciones, cuál corresponde a los Ministros, según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+      "options": {
+        "a": "Otorgar premios y recompensas propios del Departamento y proponer las que correspondan según sus normas reguladoras.",
+        "b": "Convocar y resolver los concursos de personal funcionario.",
+        "c": "Desempeñar la jefatura superior de todo el personal del Departamento.",
+        "d": "Convocar y resolver pruebas selectivas de personal funcionario y laboral."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Otorgar premios y recompensas propios del Departamento y proponer las que correspondan según sus normas reguladoras.",
+      "explanation": "La respuesta correcta es la opción A: Otorgar premios y recompensas propios del Departamento y proponer las que correspondan según sus normas reguladoras..\nTema: Ley 40/2015. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Convocar y resolver los concursos de personal funcionario.\n• C) Desempeñar la jefatura superior de todo el personal del Departamento.\n• D) Convocar y resolver pruebas selectivas de personal funcionario y laboral."
+    },
+    {
+      "id": "2026-modelo-b-pri-15",
+      "number": 15,
+      "part": "Primera parte",
+      "topic": "Unión Europea",
+      "text": "Señale la afirmación correcta sobre el Consejo Europeo, según lo dispuesto en el artículo 15 del Tratado de la Unión Europea:",
+      "options": {
+        "a": "Se pronunciará por consenso, excepto cuando los Tratados dispongan otra cosa.",
+        "b": "Elegirá a su Presidente por mayoría cualificada para un mandato de cinco años, que podrá renovarse una sola vez.",
+        "c": "Se reunirá una vez por semestre por convocatoria de su Presidente.",
+        "d": "Estará compuesto por un representante de cada Estado miembro, de rango ministerial."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Se pronunciará por consenso, excepto cuando los Tratados dispongan otra cosa.",
+      "explanation": "La respuesta correcta es la opción A: Se pronunciará por consenso, excepto cuando los Tratados dispongan otra cosa..\nTema: Unión Europea. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Elegirá a su Presidente por mayoría cualificada para un mandato de cinco años, que podrá renovarse una sola vez.\n• C) Se reunirá una vez por semestre por convocatoria de su Presidente.\n• D) Estará compuesto por un representante de cada Estado miembro, de rango ministerial."
+    },
+    {
+      "id": "2026-modelo-b-pri-16",
+      "number": 16,
+      "part": "Primera parte",
+      "topic": "Régimen Local",
+      "text": "Señale cuál de los siguientes servicios deberá prestarse en todos los Municipios, según lo dispuesto en el artículo 26 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:",
+      "options": {
+        "a": "Pavimentación de las vías públicas.",
+        "b": "Tratamiento de residuos.",
+        "c": "Prevención y extinción de incendios.",
+        "d": "Biblioteca pública."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Pavimentación de las vías públicas.",
+      "explanation": "La respuesta correcta es la opción A: Pavimentación de las vías públicas..\nTema: Régimen Local. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Tratamiento de residuos.\n• C) Prevención y extinción de incendios.\n• D) Biblioteca pública."
+    },
+    {
+      "id": "2026-modelo-b-pri-17",
+      "number": 17,
+      "part": "Primera parte",
+      "topic": "Ley 39/2015",
+      "text": "De conformidad con la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos iniciados a solicitud del interesado, ¿qué consecuencia produciría el vencimiento del plazo máximo sin haberse notificado resolución expresa?:",
+      "options": {
+        "a": "Legitimaría al interesado o interesados para entenderla estimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario.",
+        "b": "El silencio tendría efecto estimatorio en los procedimientos relativos al ejercicio del derecho de petición, a que se refiere el artículo 29 de la Constitución.",
+        "c": "Legitimaría al interesado o interesados para entenderla desestimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario.",
+        "d": "En los casos de estimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Legitimaría al interesado o interesados para entenderla estimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario.",
+      "explanation": "La respuesta correcta es la opción A: Legitimaría al interesado o interesados para entenderla estimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario..\nTema: Ley 39/2015. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) El silencio tendría efecto estimatorio en los procedimientos relativos al ejercicio del derecho de petición, a que se refiere el artículo 29 de la Constitución.\n• C) Legitimaría al interesado o interesados para entenderla desestimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario.\n• D) En los casos de estimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio."
+    },
+    {
+      "id": "2026-modelo-b-pri-18",
+      "number": 18,
+      "part": "Primera parte",
+      "topic": "Ley 39/2015",
+      "text": "Indique la respuesta correcta respecto de los efectos de los actos de las Administraciones Públicas sujetos al Derecho Administrativo a que alude el artículo 39 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "options": {
+        "a": "La eficacia del acto no quedará demorada cuando esté supeditada a su publicación.",
+        "b": "Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando se dicten en sustitución de actos nulos.",
+        "c": "Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando produzcan efectos desfavorables al interesado.",
+        "d": "La eficacia quedará demorada cuando así lo exija el contenido del acto."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "La eficacia quedará demorada cuando así lo exija el contenido del acto.",
+      "explanation": "La respuesta correcta es la opción D: La eficacia quedará demorada cuando así lo exija el contenido del acto..\nTema: Ley 39/2015. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) La eficacia del acto no quedará demorada cuando esté supeditada a su publicación.\n• B) Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando se dicten en sustitución de actos nulos.\n• C) Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando produzcan efectos desfavorables al interesado."
+    },
+    {
+      "id": "2026-modelo-b-pri-19",
+      "number": 19,
+      "part": "Primera parte",
+      "topic": "Unión Europea",
+      "text": "Señale cuál de los siguientes Estados es miembro de la Unión Europea desde el año 2004:",
+      "options": {
+        "a": "Rumanía.",
+        "b": "Suecia.",
+        "c": "Eslovenia.",
+        "d": "Austria."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Eslovenia.",
+      "explanation": "La respuesta correcta es la opción C: Eslovenia..\nTema: Unión Europea. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Rumanía.\n• B) Suecia.\n• D) Austria."
+    },
+    {
+      "id": "2026-modelo-b-pri-20",
+      "number": 20,
+      "part": "Primera parte",
+      "topic": "Ley 39/2015",
+      "text": "¿Para cuál de las siguientes actuaciones requerirán las Administraciones Públicas a los interesados el uso obligatorio de firma, en los términos del artículo 11 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+      "options": {
+        "a": "Interponer acciones.",
+        "b": "Formular denuncias.",
+        "c": "Presentar comunicaciones.",
+        "d": "Desistir de derechos."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Presentar comunicaciones.",
+      "explanation": "La respuesta correcta es la opción C: Presentar comunicaciones..\nTema: Ley 39/2015. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Interponer acciones.\n• B) Formular denuncias.\n• D) Desistir de derechos."
+    },
+    {
+      "id": "2026-modelo-b-pri-21",
+      "number": 21,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de estas materias queda excluida de la obligatoriedad de negociación:",
+      "options": {
+        "a": "Los criterios generales sobre ofertas de empleo público.",
+        "b": "La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y a la promoción profesional.",
+        "c": "La determinación y aplicación de las retribuciones complementarias de los funcionarios.",
+        "d": "Las normas que fijen los criterios y mecanismos generales en materia de evaluación del desempeño."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y a la promoción profesional.",
+      "explanation": "La respuesta correcta es la opción B: La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y a la promoción profesional..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Los criterios generales sobre ofertas de empleo público.\n• C) La determinación y aplicación de las retribuciones complementarias de los funcionarios.\n• D) Las normas que fijen los criterios y mecanismos generales en materia de evaluación del desempeño."
+    },
+    {
+      "id": "2026-modelo-b-pri-22",
+      "number": 22,
+      "part": "Primera parte",
+      "topic": "TREBEP",
+      "text": "Conforme al artículo 88.2 del Real Decreto Legislativo 5/2015, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en qué situación se encuentran los funcionarios transferidos a las Comunidades Autónomas en la función pública en la que se integran?",
+      "options": {
+        "a": "Servicios en otras Administraciones Públicas.",
+        "b": "Servicios especiales.",
+        "c": "Servicios en Comunidades Autónomas.",
+        "d": "Servicio activo."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Servicio activo.",
+      "explanation": "La respuesta correcta es la opción D: Servicio activo..\nTema: TREBEP. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Servicios en otras Administraciones Públicas.\n• B) Servicios especiales.\n• C) Servicios en Comunidades Autónomas."
+    },
+    {
+      "id": "2026-modelo-b-pri-23",
+      "number": 23,
+      "part": "Primera parte",
+      "topic": "Ley 19/2013",
+      "text": "¿Cuál de las siguientes infracciones está tipificada como muy grave conforme a la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno?",
+      "options": {
+        "a": "La publicación o utilización indebida de la documentación o información a que tengan o hayan tenido acceso por razón de su cargo o función.",
+        "b": "El abuso de autoridad en el ejercicio del cargo.",
+        "c": "La intervención en un procedimiento administrativo cuando se dé alguna de las causas de abstención legalmente señaladas.",
+        "d": "No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo, cuando causen perjuicio a la Administración o se utilice en provecho propio."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "La publicación o utilización indebida de la documentación o información a que tengan o hayan tenido acceso por razón de su cargo o función.",
+      "explanation": "La respuesta correcta es la opción A: La publicación o utilización indebida de la documentación o información a que tengan o hayan tenido acceso por razón de su cargo o función..\nTema: Ley 19/2013. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) El abuso de autoridad en el ejercicio del cargo.\n• C) La intervención en un procedimiento administrativo cuando se dé alguna de las causas de abstención legalmente señaladas.\n• D) No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo, cuando causen perjuicio a la Administración o se utilice en provecho propio."
+    },
+    {
+      "id": "2026-modelo-b-pri-24",
+      "number": 24,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "De acuerdo con el artículo 87 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, quienes se encuentran en situación de servicios especiales percibirán:",
+      "options": {
+        "a": "Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento.",
+        "b": "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin derecho a percibir los trienios que tengan reconocidos en cada momento.",
+        "c": "Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin derecho a percibir los trienios que tengan reconocidos en cada momento.",
+        "d": "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento.",
+      "explanation": "La respuesta correcta es la opción D: Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento.\n• B) Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin derecho a percibir los trienios que tengan reconocidos en cada momento.\n• C) Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin derecho a percibir los trienios que tengan reconocidos en cada momento."
+    },
+    {
+      "id": "2026-modelo-b-pri-25",
+      "number": 25,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Señale la afirmación correcta en relación con lo establecido en el artículo 97 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público sobre la prescripción de las faltas disciplinarias del personal empleado público:",
+      "options": {
+        "a": "Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los seis meses.",
+        "b": "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves al año.",
+        "c": "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses.",
+        "d": "Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los tres meses."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses.",
+      "explanation": "La respuesta correcta es la opción C: Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los seis meses.\n• B) Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves al año.\n• D) Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los tres meses."
+    },
+    {
+      "id": "2026-modelo-b-pri-26",
+      "number": 26,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes NO es una sanción disciplinaria, de conformidad con el artículo 96 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+      "options": {
+        "a": "Suspensión firme de funciones.",
+        "b": "Traslado forzoso con cambio de residencia.",
+        "c": "Separación del servicio.",
+        "d": "Deducción proporcional de retribuciones."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Deducción proporcional de retribuciones.",
+      "explanation": "La respuesta correcta es la opción D: Deducción proporcional de retribuciones..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Suspensión firme de funciones.\n• B) Traslado forzoso con cambio de residencia.\n• C) Separación del servicio."
+    },
+    {
+      "id": "2026-modelo-b-pri-27",
+      "number": 27,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Conforme al artículo 53 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, es un principio ético en la actuación de los empleados públicos:",
+      "options": {
+        "a": "Tratar con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos.",
+        "b": "Administrar los recursos y bienes públicos con austeridad y no utilizar los mismos en provecho propio o de personas allegadas.",
+        "c": "No aceptar ningún trato de favor o situación que implique privilegio o ventaja injustificada, por parte de personas físicas o entidades privadas.",
+        "d": "Obedecer las instrucciones y órdenes profesionales de los superiores, salvo que constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento de los órganos de inspección procedentes."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "No aceptar ningún trato de favor o situación que implique privilegio o ventaja injustificada, por parte de personas físicas o entidades privadas.",
+      "explanation": "La respuesta correcta es la opción C: No aceptar ningún trato de favor o situación que implique privilegio o ventaja injustificada, por parte de personas físicas o entidades privadas..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Tratar con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos.\n• B) Administrar los recursos y bienes públicos con austeridad y no utilizar los mismos en provecho propio o de personas allegadas.\n• D) Obedecer las instrucciones y órdenes profesionales de los superiores, salvo que constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento de los órganos de inspección procedentes."
+    },
+    {
+      "id": "2026-modelo-b-pri-28",
+      "number": 28,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Conforme al artículo 41 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, en relación con la clasificación económica de los estados de ingresos se consideran ingresos de capital:",
+      "options": {
+        "a": "Las transferencias corrientes.",
+        "b": "Los ingresos patrimoniales.",
+        "c": "Las tasas, precios públicos y otros ingresos.",
+        "d": "La enajenación de inversiones reales."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "La enajenación de inversiones reales.",
+      "explanation": "La respuesta correcta es la opción D: La enajenación de inversiones reales..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Las transferencias corrientes.\n• B) Los ingresos patrimoniales.\n• C) Las tasas, precios públicos y otros ingresos."
+    },
+    {
+      "id": "2026-modelo-b-pri-29",
+      "number": 29,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Conforme a la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo que dicha disposición, criterio o práctica puedan justificarse objetivamente en atención a una finalidad legítima y que los medios para alcanzar dicha finalidad sean necesarios y adecuados, se considera:",
+      "options": {
+        "a": "Acoso sexual.",
+        "b": "Acoso por razón de sexo.",
+        "c": "Discriminación directa por razón de sexo.",
+        "d": "Discriminación indirecta por razón de sexo."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Discriminación indirecta por razón de sexo.",
+      "explanation": "La respuesta correcta es la opción D: Discriminación indirecta por razón de sexo..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Acoso sexual.\n• B) Acoso por razón de sexo.\n• C) Discriminación directa por razón de sexo."
+    },
+    {
+      "id": "2026-modelo-b-pri-30",
+      "number": 30,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "El artículo 28 de la Ley 47/2003 de 26 de noviembre, General Presupuestaria, establece que los escenarios presupuestarios plurianuales en los que se enmarcarán anualmente los Presupuestos Generales del Estado serán confeccionados por:",
+      "options": {
+        "a": "El Consejo de Ministros.",
+        "b": "El Ministerio de Hacienda.",
+        "c": "El Ministerio de Economía, Comercio y Empresa.",
+        "d": "Las Cortes Generales."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "El Ministerio de Hacienda.",
+      "explanation": "La respuesta correcta es la opción B: El Ministerio de Hacienda..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) El Consejo de Ministros.\n• C) El Ministerio de Economía, Comercio y Empresa.\n• D) Las Cortes Generales."
+    },
+    {
+      "id": "2026-modelo-b-pri-31",
+      "number": 31,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras contiene un error ortográfico:",
+      "options": {
+        "a": "Oriunda.",
+        "b": "Ermitaño.",
+        "c": "Eximio.",
+        "d": "Livido."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Livido.",
+      "explanation": "La respuesta correcta es la opción D: Livido..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Oriunda.\n• B) Ermitaño.\n• C) Eximio."
+    },
+    {
+      "id": "2026-modelo-b-pri-32",
+      "number": 32,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras contiene un error ortográfico:",
+      "options": {
+        "a": "Leitmotib.",
+        "b": "Oaxaqueño.",
+        "c": "Sonámbulo.",
+        "d": "Hortícola."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Leitmotib.",
+      "explanation": "La respuesta correcta es la opción A: Leitmotib..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Oaxaqueño.\n• C) Sonámbulo.\n• D) Hortícola."
+    },
+    {
+      "id": "2026-modelo-b-pri-33",
+      "number": 33,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique cuál de las siguientes palabras contiene un error ortográfico:",
+      "options": {
+        "a": "Duermevela.",
+        "b": "Diéresis.",
+        "c": "Exhuberante.",
+        "d": "Viudedad."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Exhuberante.",
+      "explanation": "La respuesta correcta es la opción C: Exhuberante..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Duermevela.\n• B) Diéresis.\n• D) Viudedad."
+    },
+    {
+      "id": "2026-modelo-b-pri-34",
+      "number": 34,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra VENTURA.",
+      "options": {
+        "a": "Desdicha.",
+        "b": "Suerte.",
+        "c": "Destino.",
+        "d": "Azar."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Desdicha.",
+      "explanation": "La respuesta correcta es la opción A: Desdicha..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Suerte.\n• C) Destino.\n• D) Azar."
+    },
+    {
+      "id": "2026-modelo-b-pri-35",
+      "number": 35,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra TERSO.",
+      "options": {
+        "a": "Ingenioso.",
+        "b": "Fino.",
+        "c": "Dulce.",
+        "d": "Rugoso."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Rugoso.",
+      "explanation": "La respuesta correcta es la opción D: Rugoso..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Ingenioso.\n• B) Fino.\n• C) Dulce."
+    },
+    {
+      "id": "2026-modelo-b-pri-36",
+      "number": 36,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra ERIAL.",
+      "options": {
+        "a": "Páramo.",
+        "b": "Vergel.",
+        "c": "Desierto.",
+        "d": "Descampado."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Vergel.",
+      "explanation": "La respuesta correcta es la opción B: Vergel..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Páramo.\n• C) Desierto.\n• D) Descampado."
+    },
+    {
+      "id": "2026-modelo-b-pri-37",
+      "number": 37,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra HEREJE.",
+      "options": {
+        "a": "Ortodoxo.",
+        "b": "Arrepentido.",
+        "c": "Penitente.",
+        "d": "Heterodoxo."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Heterodoxo.",
+      "explanation": "La respuesta correcta es la opción D: Heterodoxo..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Ortodoxo.\n• B) Arrepentido.\n• C) Penitente."
+    },
+    {
+      "id": "2026-modelo-b-pri-38",
+      "number": 38,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra FANTÁSTICA.",
+      "options": {
+        "a": "Tangible.",
+        "b": "Pésima.",
+        "c": "Estupenda.",
+        "d": "Deplorable."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Estupenda.",
+      "explanation": "La respuesta correcta es la opción C: Estupenda..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Tangible.\n• B) Pésima.\n• D) Deplorable."
+    },
+    {
+      "id": "2026-modelo-b-pri-39",
+      "number": 39,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra DESLAVAZADO.",
+      "options": {
+        "a": "Estructurado.",
+        "b": "Insulso.",
+        "c": "Avanzado.",
+        "d": "Atrasado."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Insulso.",
+      "explanation": "La respuesta correcta es la opción B: Insulso..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Estructurado.\n• C) Avanzado.\n• D) Atrasado."
+    },
+    {
+      "id": "2026-modelo-b-pri-40",
+      "number": 40,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Tenemos un grupo de 50 personas inscritas en una conferencia, pero sólo asisten el 64 % de los inscritos. ¿Cuántas de las personas inscritas han faltado?",
+      "options": {
+        "a": "18.",
+        "b": "32.",
+        "c": "34.",
+        "d": "16."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "18.",
+      "explanation": "La respuesta correcta es la opción A: 18..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) 32.\n• C) 34.\n• D) 16."
+    },
+    {
+      "id": "2026-modelo-b-pri-41",
+      "number": 41,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Si hay un 8 % de descuento en un producto cuyo precio original es de 45 €, ¿qué importe se pagará una vez aplicado el descuento?",
+      "options": {
+        "a": "40,25 €",
+        "b": "41,40 €",
+        "c": "38,72 €",
+        "d": "39,05 €"
+      },
+      "correctLetter": "b",
+      "correctAnswer": "41,40 €",
+      "explanation": "La respuesta correcta es la opción B: 41,40 €.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 40,25 €\n• C) 38,72 €\n• D) 39,05 €"
+    },
+    {
+      "id": "2026-modelo-b-pri-42",
+      "number": 42,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Hemos estado pagando 58 € al mes por la suscripción a un gimnasio y este mes se incrementa el precio un 4 %. ¿Qué importe pagaremos una vez aplicado el incremento de precio?",
+      "options": {
+        "a": "60,90 €",
+        "b": "63,00 €",
+        "c": "61,77 €",
+        "d": "60,32 €"
+      },
+      "correctLetter": "d",
+      "correctAnswer": "60,32 €",
+      "explanation": "La respuesta correcta es la opción D: 60,32 €.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 60,90 €\n• B) 63,00 €\n• C) 61,77 €"
+    },
+    {
+      "id": "2026-modelo-b-pri-43",
+      "number": 43,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Qué número continúa la secuencia 5, 3, 15, 4, 60, 5, _?",
+      "options": {
+        "a": "300",
+        "b": "320",
+        "c": "280",
+        "d": "340"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "300",
+      "explanation": "La respuesta correcta es la opción A: 300.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) 320\n• C) 280\n• D) 340"
+    },
+    {
+      "id": "2026-modelo-b-pri-44",
+      "number": 44,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Qué número continúa la secuencia 384, 96, 24, _?",
+      "options": {
+        "a": "3",
+        "b": "9",
+        "c": "12",
+        "d": "6"
+      },
+      "correctLetter": "d",
+      "correctAnswer": "6",
+      "explanation": "La respuesta correcta es la opción D: 6.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 3\n• B) 9\n• C) 12"
+    },
+    {
+      "id": "2026-modelo-b-pri-45",
+      "number": 45,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Tenemos que preparar 616 paquetes de bienvenida. El primer día preparamos tres octavos del total de paquetes y el segundo día preparamos dos octavos de total. ¿Cuántos paquetes nos quedan por preparar?",
+      "options": {
+        "a": "259.",
+        "b": "231.",
+        "c": "212.",
+        "d": "244."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "231.",
+      "explanation": "La respuesta correcta es la opción B: 231..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 259.\n• C) 212.\n• D) 244."
+    },
+    {
+      "id": "2026-modelo-b-pri-46",
+      "number": 46,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Halla el valor de x en la siguiente ecuación: 10 - 9x = 4(x - 4)",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correctLetter": "b",
+      "correctAnswer": "2",
+      "explanation": "La respuesta correcta es la opción B: 2.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 1\n• C) 3\n• D) 4"
+    },
+    {
+      "id": "2026-modelo-b-pri-47",
+      "number": 47,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Halla el valor de x en la siguiente ecuación: 5(5x - 3) = x",
+      "options": {
+        "a": "1,447",
+        "b": "0,098",
+        "c": "0,916",
+        "d": "0,625"
+      },
+      "correctLetter": "d",
+      "correctAnswer": "0,625",
+      "explanation": "La respuesta correcta es la opción D: 0,625.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 1,447\n• B) 0,098\n• C) 0,916"
+    },
+    {
+      "id": "2026-modelo-b-pri-48",
+      "number": 48,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "Halla el valor de x en la siguiente ecuación: 9(7x - 13) = -x +1",
+      "options": {
+        "a": "1,84",
+        "b": "-2,08",
+        "c": "1,55",
+        "d": "8,08 Préstamos Título Autor Lugar edición Año de publicación Editorial Ejemplares disponibles Ejemplares prestados Préstamos realizados Aranmanoth Matute, Ana María Barcelona 2000 Destino 5 2 249 Contra Vosotros Soriano, Mercedes Madrid 1998 Alfaguara 5 4 114 Mano de sombra Marías, Javier Madrid 1997 Santillana 7 5 311 Adiós a las novias Puértolas, Soledad Barcelona 1998 Anagrama 14 6 201 La temporada de caza Camilleri, Andrea Barcelona 2000 Anagrama 15 5 154 El equipaje del viajero Saramago, José Madrid 1999 Alfaguara 11 3 248 El amante lesbiano Sampedro, José Luis Barcelona 2000 Plaza & Janés 8 7 130 Entre visillos Martín Gaite, Carmen Barcelona 1998 Destino 10 3 268 Un calor tan cercano Torres, Maruja Madrid 1997 Santillana 15 5 290 Hija de la fortuna Allende, Isabel Barcelona 1999 Plaza & Janés 13 7 206 Responda a las siguientes preguntas según la tabla llamada Préstamos:"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "1,84",
+      "explanation": "La respuesta correcta es la opción A: 1,84.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) -2,08\n• C) 1,55\n• D) 8,08 Préstamos Título Autor Lugar edición Año de publicación Editorial Ejemplares disponibles Ejemplares prestados Préstamos realizados Aranmanoth Matute, Ana María Barcelona 2000 Destino 5 2 249 Contra Vosotros Soriano, Mercedes Madrid 1998 Alfaguara 5 4 114 Mano de sombra Marías, Javier Madrid 1997 Santillana 7 5 311 Adiós a las novias Puértolas, Soledad Barcelona 1998 Anagrama 14 6 201 La temporada de caza Camilleri, Andrea Barcelona 2000 Anagrama 15 5 154 El equipaje del viajero Saramago, José Madrid 1999 Alfaguara 11 3 248 El amante lesbiano Sampedro, José Luis Barcelona 2000 Plaza & Janés 8 7 130 Entre visillos Martín Gaite, Carmen Barcelona 1998 Destino 10 3 268 Un calor tan cercano Torres, Maruja Madrid 1997 Santillana 15 5 290 Hija de la fortuna Allende, Isabel Barcelona 1999 Plaza & Janés 13 7 206 Responda a las siguientes preguntas según la tabla llamada Préstamos:"
+    },
+    {
+      "id": "2026-modelo-b-pri-49",
+      "number": 49,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes editoriales acumula un mayor número de préstamos realizados?",
+      "options": {
+        "a": "Destino.",
+        "b": "Santillana.",
+        "c": "Anagrama.",
+        "d": "Plaza & Janés."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Santillana.",
+      "explanation": "La respuesta correcta es la opción B: Santillana..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Destino.\n• C) Anagrama.\n• D) Plaza & Janés."
+    },
+    {
+      "id": "2026-modelo-b-pri-50",
+      "number": 50,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes títulos está publicado en una editorial de Barcelona, en un año posterior a 1998 y cuenta con más de 10 ejemplares disponibles?",
+      "options": {
+        "a": "Entre visillos.",
+        "b": "El amante lesbiano.",
+        "c": "Hija de la fortuna.",
+        "d": "Un calor tan cercano."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Hija de la fortuna.",
+      "explanation": "La respuesta correcta es la opción C: Hija de la fortuna..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Entre visillos.\n• B) El amante lesbiano.\n• D) Un calor tan cercano."
+    },
+    {
+      "id": "2026-modelo-b-pri-51",
+      "number": 51,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes editoriales acumula un mayor número de ejemplares disponibles?",
+      "options": {
+        "a": "Plaza & Janés.",
+        "b": "Destino.",
+        "c": "Alfaguara.",
+        "d": "Santillana."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Santillana.",
+      "explanation": "La respuesta correcta es la opción D: Santillana..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Plaza & Janés.\n• B) Destino.\n• C) Alfaguara."
+    },
+    {
+      "id": "2026-modelo-b-pri-52",
+      "number": 52,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes títulos tiene un mayor porcentaje de ejemplares prestados con respecto a los disponibles?",
+      "options": {
+        "a": "La temporada de caza.",
+        "b": "Aranmanoth.",
+        "c": "El equipaje del viajero.",
+        "d": "Entre visillos."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Aranmanoth.",
+      "explanation": "La respuesta correcta es la opción B: Aranmanoth..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) La temporada de caza.\n• C) El equipaje del viajero.\n• D) Entre visillos."
+    },
+    {
+      "id": "2026-modelo-b-pri-53",
+      "number": 53,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes editoriales acumula un mayor número de ejemplares prestados ?",
+      "options": {
+        "a": "Plaza & Janés.",
+        "b": "Alfaguara.",
+        "c": "Anagrama.",
+        "d": "Santillana."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Plaza & Janés.",
+      "explanation": "La respuesta correcta es la opción A: Plaza & Janés..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Alfaguara.\n• C) Anagrama.\n• D) Santillana."
+    },
+    {
+      "id": "2026-modelo-b-pri-54",
+      "number": 54,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes autores tiene un mayor porcentaje de ejemplares prestados con respecto al total de préstamos realizados?",
+      "options": {
+        "a": "Sampedro, José Luis.",
+        "b": "Puértolas, Soledad.",
+        "c": "Marías, Javier.",
+        "d": "Martín Gaite, Carmen. Desplazamientos Proyecto Departamento Oficina Duración días Kilómetros Peajes/Euros Dieta Euros A-115 Administración Zaragoza 1 505 40,64 Media (0,5 días) 24,50 M-254 Marketing Zaragoza 0,5 721 16,60 Día 55,45 C-491 Administración Valencia 2 678 10,84 A-115 Marketing Tarragona 1 1.425 38,90 Combustible: 0,2 €/Km M-254 Técnico Bilbao 2 1.250 30,40 C-510 Comercial Valencia 3 707 22,34 C-510 Marketing Bilbao 0,5 1.388 11,78 M-254 Técnico Málaga 3 962 35,87 C-510 Comercial Tarragona 2 1.104 5,97 A-115 Comercial Málaga 2 1.541 22,72 Responda a las siguientes preguntas según la tabla llamada Desplazamientos:"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Sampedro, José Luis.",
+      "explanation": "La respuesta correcta es la opción A: Sampedro, José Luis..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Puértolas, Soledad.\n• C) Marías, Javier.\n• D) Martín Gaite, Carmen. Desplazamientos Proyecto Departamento Oficina Duración días Kilómetros Peajes/Euros Dieta Euros A-115 Administración Zaragoza 1 505 40,64 Media (0,5 días) 24,50 M-254 Marketing Zaragoza 0,5 721 16,60 Día 55,45 C-491 Administración Valencia 2 678 10,84 A-115 Marketing Tarragona 1 1.425 38,90 Combustible: 0,2 €/Km M-254 Técnico Bilbao 2 1.250 30,40 C-510 Comercial Valencia 3 707 22,34 C-510 Marketing Bilbao 0,5 1.388 11,78 M-254 Técnico Málaga 3 962 35,87 C-510 Comercial Tarragona 2 1.104 5,97 A-115 Comercial Málaga 2 1.541 22,72 Responda a las siguientes preguntas según la tabla llamada Desplazamientos:"
+    },
+    {
+      "id": "2026-modelo-b-pri-55",
+      "number": 55,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes departamentos tiene una media mayor de pago en euros por peaje?",
+      "options": {
+        "a": "Comercial.",
+        "b": "Administración.",
+        "c": "Marketing.",
+        "d": "Técnico."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Técnico.",
+      "explanation": "La respuesta correcta es la opción D: Técnico..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Comercial.\n• B) Administración.\n• C) Marketing."
+    },
+    {
+      "id": "2026-modelo-b-pri-56",
+      "number": 56,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes proyectos ha tenido un mayor pago de peajes por kilómetro realizado?",
+      "options": {
+        "a": "C-510",
+        "b": "C-491",
+        "c": "A-115",
+        "d": "M-254"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "A-115",
+      "explanation": "La respuesta correcta es la opción C: A-115.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) C-510\n• B) C-491\n• D) M-254"
+    },
+    {
+      "id": "2026-modelo-b-pri-57",
+      "number": 57,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes oficinas ha realizado un mayor número de kilómetros?",
+      "options": {
+        "a": "Zaragoza.",
+        "b": "Valencia.",
+        "c": "Tarragona.",
+        "d": "Bilbao."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Bilbao.",
+      "explanation": "La respuesta correcta es la opción D: Bilbao..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) Zaragoza.\n• B) Valencia.\n• C) Tarragona."
+    },
+    {
+      "id": "2026-modelo-b-pri-58",
+      "number": 58,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes departamentos tiene una media mayor de duración en días de sus desplazamientos?",
+      "options": {
+        "a": "Técnico.",
+        "b": "Marketing.",
+        "c": "Comercial.",
+        "d": "Administración."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Técnico.",
+      "explanation": "La respuesta correcta es la opción A: Técnico..\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• B) Marketing.\n• C) Comercial.\n• D) Administración."
+    },
+    {
+      "id": "2026-modelo-b-pri-59",
+      "number": 59,
+      "part": "Primera parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes es el porcentaje de kilómetros realizados en el proyecto A-115 con respecto al total de kilómetros de todos los proyectos?",
+      "options": {
+        "a": "34,51 %",
+        "b": "32,82 %",
+        "c": "33,76 %",
+        "d": "31,68 %"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "33,76 %",
+      "explanation": "La respuesta correcta es la opción C: 33,76 %.\nTema: Organización del Estado. Bloque: Primera parte.\nPor qué las otras opciones no son correctas:\n• A) 34,51 %\n• B) 32,82 %\n• D) 31,68 %"
+    },
+    {
+      "id": "2026-modelo-b-seg-10",
+      "number": 10,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Qué quiere decir CSV en el marco del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos?",
+      "options": {
+        "a": "Clave Segura de Validación.",
+        "b": "Clave de Seguridad Verificada.",
+        "c": "Código de Seguridad Validado.",
+        "d": "Código Seguro de Verificación."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Código Seguro de Verificación.",
+      "explanation": "La respuesta correcta es la opción D: Código Seguro de Verificación..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Clave Segura de Validación.\n• B) Clave de Seguridad Verificada.\n• C) Código de Seguridad Validado."
+    },
+    {
+      "id": "2026-modelo-b-seg-11",
+      "number": 11,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "Según la ISO/IEC 27000, el conjunto de elementos interrelacionados o interactuantes que utiliza una organización para establecer una política y unos objetivos de seguridad de la información y alcanzar dichos objetivos, basándose en un enfoque de gestión del riesgo y de mejora continua, ¿qué nombre recibe?",
+      "options": {
+        "a": "Sistema de Información.",
+        "b": "Sistema de Gestión de la Seguridad de la Información.",
+        "c": "Seguridad de la Información.",
+        "d": "Gestión de incidentes de Seguridad de la Información."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Sistema de Gestión de la Seguridad de la Información.",
+      "explanation": "La respuesta correcta es la opción B: Sistema de Gestión de la Seguridad de la Información..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Sistema de Información.\n• C) Seguridad de la Información.\n• D) Gestión de incidentes de Seguridad de la Información."
+    },
+    {
+      "id": "2026-modelo-b-seg-12",
+      "number": 12,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Qué es un insider en ciberseguridad?",
+      "options": {
+        "a": "Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad de forma intencionada.",
+        "b": "Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad de forma accidental.",
+        "c": "Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad de forma intencionada.",
+        "d": "Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad de forma accidental."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad de forma intencionada.",
+      "explanation": "La respuesta correcta es la opción C: Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad de forma intencionada..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad de forma intencionada.\n• B) Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad de forma accidental.\n• D) Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad de forma accidental."
+    },
+    {
+      "id": "2026-modelo-b-seg-13",
+      "number": 13,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "En materia de seguridad informática, ¿qué nombre recibe la técnica que consiste en manipular publicidad en línea con el objetivo de conseguir infectar dispositivos, de manera que, cuando el usuario accede a alguno de esos anuncios instala software malicioso sin ser consciente de ello?",
+      "options": {
+        "a": "Crimeware.",
+        "b": "Warshipping.",
+        "c": "Malvertising.",
+        "d": "Spyware."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Malvertising.",
+      "explanation": "La respuesta correcta es la opción C: Malvertising..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Crimeware.\n• B) Warshipping.\n• D) Spyware."
+    },
+    {
+      "id": "2026-modelo-b-seg-14",
+      "number": 14,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de los siguientes estándares de codificación es el más utilizado en los sistemas operativos modernos debido a su capacidad para representar casi todos los idiomas, símbolos y emojis mediante una longitud de bits variable?",
+      "options": {
+        "a": "UTF-8 (Unicode)",
+        "b": "ASCII",
+        "c": "EBCDIC",
+        "d": "Sistema Binario Puro"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "UTF-8 (Unicode)",
+      "explanation": "La respuesta correcta es la opción A: UTF-8 (Unicode).\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) ASCII\n• C) EBCDIC\n• D) Sistema Binario Puro"
+    },
+    {
+      "id": "2026-modelo-b-seg-15",
+      "number": 15,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes afirmaciones define correctamente la característica principal del almacenamiento secundario?",
+      "options": {
+        "a": "Es una memoria volátil que almacena los datos temporales que el procesador necesita utilizar de manera inmediata.",
+        "b": "Es un soporte de almacenamiento no volátil que permite guardar datos de forma permanente, incluso cuando el dispositivo se apaga.",
+        "c": "Es un tipo de memoria de solo lectura que contiene las instrucciones críticas para el arranque del sistema.",
+        "d": "Es el espacio de almacenamiento temporal ubicado dentro de la CPU para acelerar el procesamiento de cálculos."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Es un soporte de almacenamiento no volátil que permite guardar datos de forma permanente, incluso cuando el dispositivo se apaga.",
+      "explanation": "La respuesta correcta es la opción B: Es un soporte de almacenamiento no volátil que permite guardar datos de forma permanente, incluso cuando el dispositivo se apaga..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Es una memoria volátil que almacena los datos temporales que el procesador necesita utilizar de manera inmediata.\n• C) Es un tipo de memoria de solo lectura que contiene las instrucciones críticas para el arranque del sistema.\n• D) Es el espacio de almacenamiento temporal ubicado dentro de la CPU para acelerar el procesamiento de cálculos."
+    },
+    {
+      "id": "2026-modelo-b-seg-16",
+      "number": 16,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Qué es el plug and play en el sistema operativo de Windows 11?",
+      "options": {
+        "a": "Es un sistema de virtualización que permite ejecutar varios sistemas operativos simultáneamente sin modificar el hardware físico.",
+        "b": "Es un protocolo de seguridad que cifra automáticamente los dispositivos externos antes de que el sistema los reconozca.",
+        "c": "Es la técnica que permite a un sistema informático adaptarse a los cambios de hardware con mínima intervención del usuario, permitiendo agregar o quitar dispositivos sin configuración manual.",
+        "d": "Es una función del sistema que optimiza el rendimiento del procesador al detectar nuevos componentes internos instalados."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Es la técnica que permite a un sistema informático adaptarse a los cambios de hardware con mínima intervención del usuario, permitiendo agregar o quitar dispositivos sin configuración manual.",
+      "explanation": "La respuesta correcta es la opción C: Es la técnica que permite a un sistema informático adaptarse a los cambios de hardware con mínima intervención del usuario, permitiendo agregar o quitar dispositivos sin configuración manual..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Es un sistema de virtualización que permite ejecutar varios sistemas operativos simultáneamente sin modificar el hardware físico.\n• B) Es un protocolo de seguridad que cifra automáticamente los dispositivos externos antes de que el sistema los reconozca.\n• D) Es una función del sistema que optimiza el rendimiento del procesador al detectar nuevos componentes internos instalados."
+    },
+    {
+      "id": "2026-modelo-b-seg-17",
+      "number": 17,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En el panel de Configuración de Windows 11, dentro de la categoría Personalización, si accedemos al apartado de Temas y seleccionamos la opción Configuración de iconos de escritorio, ¿cuáles son los iconos específicos del sistema que podemos activar o desactivar en esta ventana?",
+      "options": {
+        "a": "Pantalla, Sonido, Notificaciones, Concentración y Almacenamiento.",
+        "b": "Equipo, Archivos del usuario, Red, Papelera de reciclaje y Panel de control.",
+        "c": "Escritorio, Descargas, Documentos, Imágenes, Música y Vídeos.",
+        "d": "Fondo, Colores, Iluminación dinámica y Pantalla de bloqueo."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Equipo, Archivos del usuario, Red, Papelera de reciclaje y Panel de control.",
+      "explanation": "La respuesta correcta es la opción B: Equipo, Archivos del usuario, Red, Papelera de reciclaje y Panel de control..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Pantalla, Sonido, Notificaciones, Concentración y Almacenamiento.\n• C) Escritorio, Descargas, Documentos, Imágenes, Música y Vídeos.\n• D) Fondo, Colores, Iluminación dinámica y Pantalla de bloqueo."
+    },
+    {
+      "id": "2026-modelo-b-seg-18",
+      "number": 18,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Windows 11, ¿cuáles son algunas de las opciones que aparecen en la pantalla de seguridad al presionar la combinación de teclas Ctrl + Alt + Supr?",
+      "options": {
+        "a": "Buscar; Cambiar de usuario; Administrador de tareas; Cerrar sesión.",
+        "b": "Configuración; Cambiar de usuario; Administrador de tareas; Cerrar sesión.",
+        "c": "Bloquear; Cambiar de usuario; Cerrar sesión; Administrador de tareas.",
+        "d": "Suspender; Cambiar de usuario; Administrador de tareas; Cerrar sesión."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Bloquear; Cambiar de usuario; Cerrar sesión; Administrador de tareas.",
+      "explanation": "La respuesta correcta es la opción C: Bloquear; Cambiar de usuario; Cerrar sesión; Administrador de tareas..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Buscar; Cambiar de usuario; Administrador de tareas; Cerrar sesión.\n• B) Configuración; Cambiar de usuario; Administrador de tareas; Cerrar sesión.\n• D) Suspender; Cambiar de usuario; Administrador de tareas; Cerrar sesión."
+    },
+    {
+      "id": "2026-modelo-b-seg-19",
+      "number": 19,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Windows 11, de las opciones propuestas, ¿qué tareas se pueden realizar desde el Administrador de tareas?",
+      "options": {
+        "a": "Finalizar procesos que no responden, monitorizar el uso de CPU/RAM en tiempo real y gestionar las aplicaciones que utiliza el sistema.",
+        "b": "Ajustar la resolución de pantalla, cambiar el brillo de la pantalla integrada y cambiar el tamaño del texto, las aplicaciones y otros elementos.",
+        "c": "Crear carpetas en el Explorador de archivos, editar tareas y crear calendarios.",
+        "d": "Configurar el tiempo de espera para que la pantalla se apague, activar el ahorro de energía y cambiar el plan de rendimiento del procesador."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Finalizar procesos que no responden, monitorizar el uso de CPU/RAM en tiempo real y gestionar las aplicaciones que utiliza el sistema.",
+      "explanation": "La respuesta correcta es la opción A: Finalizar procesos que no responden, monitorizar el uso de CPU/RAM en tiempo real y gestionar las aplicaciones que utiliza el sistema..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) Ajustar la resolución de pantalla, cambiar el brillo de la pantalla integrada y cambiar el tamaño del texto, las aplicaciones y otros elementos.\n• C) Crear carpetas en el Explorador de archivos, editar tareas y crear calendarios.\n• D) Configurar el tiempo de espera para que la pantalla se apague, activar el ahorro de energía y cambiar el plan de rendimiento del procesador."
+    },
+    {
+      "id": "2026-modelo-b-seg-20",
+      "number": 20,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Windows 11, ¿cómo se denomina al elemento de interfaz interactivo y dinámico que funciona como un contenedor visual asociado a una aplicación, diseñado para mostrar información personalizada y gráficos de un vistazo, sin necesidad de abrir el programa completo?",
+      "options": {
+        "a": "Barra de tareas.",
+        "b": "Acceso directo.",
+        "c": "Widget.",
+        "d": "Controles XAML."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Widget.",
+      "explanation": "La respuesta correcta es la opción C: Widget..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Barra de tareas.\n• B) Acceso directo.\n• D) Controles XAML."
+    },
+    {
+      "id": "2026-modelo-b-seg-21",
+      "number": 21,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Windows 11, accediendo a Inicio > Configuración > Personalización, ¿cuál de las siguientes opciones corresponde específicamente a la configuración de Colores del sistema?",
+      "options": {
+        "a": "Activar o desactivar el efecto transparencia, por lo que las ventanas y las superficies aparecen traslúcidas.",
+        "b": "Cambiar los colores que aparecen en Windows y en las aplicaciones, pudiendo elegir entre el modo resaltado y contrastado.",
+        "c": "Habilitar la opción para ajustar automáticamente la temperatura de color de la pantalla según la hora del día, modificando los tonos cálidos y fríos para reducir la fatiga visual.",
+        "d": "Configurar el “Color principal del sistema”, que permite aplicar temas de color para deficiencias visuales y sensibilidad a la luz."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Activar o desactivar el efecto transparencia, por lo que las ventanas y las superficies aparecen traslúcidas.",
+      "explanation": "La respuesta correcta es la opción A: Activar o desactivar el efecto transparencia, por lo que las ventanas y las superficies aparecen traslúcidas..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) Cambiar los colores que aparecen en Windows y en las aplicaciones, pudiendo elegir entre el modo resaltado y contrastado.\n• C) Habilitar la opción para ajustar automáticamente la temperatura de color de la pantalla según la hora del día, modificando los tonos cálidos y fríos para reducir la fatiga visual.\n• D) Configurar el “Color principal del sistema”, que permite aplicar temas de color para deficiencias visuales y sensibilidad a la luz."
+    },
+    {
+      "id": "2026-modelo-b-seg-22",
+      "number": 22,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Windows 11, ¿cuál es la función principal de los escritorios virtuales?",
+      "options": {
+        "a": "Ejecutar varios sistemas operativos de manera simultánea sin necesidad de reiniciar el equipo.",
+        "b": "Dividir la pantalla en varias áreas para mostrar distintas aplicaciones al mismo tiempo en un mismo escritorio.",
+        "c": "Crear entornos de trabajo independientes, lo que permiten separar tareas y organizar mejor el trabajo diario.",
+        "d": "Crear perfiles de usuario adicionales con configuraciones y archivos completamente independientes."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Crear entornos de trabajo independientes, lo que permiten separar tareas y organizar mejor el trabajo diario.",
+      "explanation": "La respuesta correcta es la opción C: Crear entornos de trabajo independientes, lo que permiten separar tareas y organizar mejor el trabajo diario..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Ejecutar varios sistemas operativos de manera simultánea sin necesidad de reiniciar el equipo.\n• B) Dividir la pantalla en varias áreas para mostrar distintas aplicaciones al mismo tiempo en un mismo escritorio.\n• D) Crear perfiles de usuario adicionales con configuraciones y archivos completamente independientes."
+    },
+    {
+      "id": "2026-modelo-b-seg-23",
+      "number": 23,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Señale la respuesta correcta sobre el funcionamiento de Microsoft Access 365:",
+      "options": {
+        "a": "Una vez borrado un registro, no existe ningún comando para deshacer la operación.",
+        "b": "En una tabla pueden existir dos campos con el mismo nombre.",
+        "c": "La longitud máxima del tipo Texto corto es de 249 caracteres.",
+        "d": "Todas las propiedades de campo están disponibles para todos los tipos de datos posibles."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Una vez borrado un registro, no existe ningún comando para deshacer la operación.",
+      "explanation": "La respuesta correcta es la opción A: Una vez borrado un registro, no existe ningún comando para deshacer la operación..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) En una tabla pueden existir dos campos con el mismo nombre.\n• C) La longitud máxima del tipo Texto corto es de 249 caracteres.\n• D) Todas las propiedades de campo están disponibles para todos los tipos de datos posibles."
+    },
+    {
+      "id": "2026-modelo-b-seg-24",
+      "number": 24,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes afirmaciones es correcta sobre un archivo en un sistema operativo actual?",
+      "options": {
+        "a": "Es un conjunto de información volátil que se pierde al apagar el equipo.",
+        "b": "Se identifica mediante un nombre y puede tener una extensión.",
+        "c": "Solo existe mientras una aplicación está en ejecución.",
+        "d": "No puede organizarse dentro de carpetas."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Se identifica mediante un nombre y puede tener una extensión.",
+      "explanation": "La respuesta correcta es la opción B: Se identifica mediante un nombre y puede tener una extensión..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Es un conjunto de información volátil que se pierde al apagar el equipo.\n• C) Solo existe mientras una aplicación está en ejecución.\n• D) No puede organizarse dentro de carpetas."
+    },
+    {
+      "id": "2026-modelo-b-seg-25",
+      "number": 25,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Qué nombre recibe la capacidad de un sistema basado en inteligencia artificial para generar contenido original y creativo, como imágenes, texto o música, a partir de un conjunto de datos de entrada?",
+      "options": {
+        "a": "RPA (Robotic Process Automation).",
+        "b": "Robotización industrial.",
+        "c": "Automatización inteligente.",
+        "d": "Inteligencia Artificial generativa."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Inteligencia Artificial generativa.",
+      "explanation": "La respuesta correcta es la opción D: Inteligencia Artificial generativa..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) RPA (Robotic Process Automation).\n• B) Robotización industrial.\n• C) Automatización inteligente."
+    },
+    {
+      "id": "2026-modelo-b-seg-26",
+      "number": 26,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En una combinación de correspondencia en Microsoft Word 365 se requiere que una carta muestre el texto \"Vencido\" solo si la fecha actual es posterior a la fecha de pago. ¿Qué regla es la más adecuada?",
+      "options": {
+        "a": "Siguiente registro si.",
+        "b": "Si... Entonces... Sino.",
+        "c": "Saltar registro si.",
+        "d": "Rellenar."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Si... Entonces... Sino.",
+      "explanation": "La respuesta correcta es la opción B: Si... Entonces... Sino..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Siguiente registro si.\n• C) Saltar registro si.\n• D) Rellenar."
+    },
+    {
+      "id": "2026-modelo-b-seg-27",
+      "number": 27,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Windows 11, al hacer clic en el botón Inicio, seleccionar Configuración, entrar en el apartado Sistema y acceder a la sección Almacenamiento, ¿cuáles son las cuatro categorías de Recomendaciones de limpieza que ofrece el sistema?",
+      "options": {
+        "a": "Archivos residuales, copias de seguridad sin usar, archivos sincronizados a la nube, aplicaciones sin usar.",
+        "b": "Archivos residuales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones sin usar.",
+        "c": "Archivos temporales, archivos duplicados, archivos sincronizados a la nube, aplicaciones en segundo plano.",
+        "d": "Archivos temporales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones sin usar."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Archivos temporales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones sin usar.",
+      "explanation": "La respuesta correcta es la opción D: Archivos temporales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones sin usar..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Archivos residuales, copias de seguridad sin usar, archivos sincronizados a la nube, aplicaciones sin usar.\n• B) Archivos residuales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones sin usar.\n• C) Archivos temporales, archivos duplicados, archivos sincronizados a la nube, aplicaciones en segundo plano."
+    },
+    {
+      "id": "2026-modelo-b-seg-28",
+      "number": 28,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Para utilizar una aplicación diferente a la que tiene asociada el archivo por defecto, ¿cuál es el procedimiento que permite cambiar la aplicación predeterminada para abrir un tipo de archivo específico en Windows 11?",
+      "options": {
+        "a": "Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Propiedades”, hacer clic en la pestaña “Personalizar”, en el grupo “Íconos de carpeta” seleccionar “Cambiar icono…” y, por último, “Elegir otra aplicación” y seleccionar la aplicación correspondiente.",
+        "b": "Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Abrir con”, elegir una aplicación propuesta, o en su caso, seleccionar “Elegir otra aplicación” y seleccionar la aplicación correspondiente.",
+        "c": "Hacer clic en “Inicio”, seleccionar “Configuración”, en el menú lateral izquierdo seleccionar la sección “Aplicaciones”, en el panel principal seleccionar la opción “Configuración avanzada de aplicaciones” y, por último, hacer clic en “Elegir otra aplicación” y seleccionar la aplicación correspondiente.",
+        "d": "Hacer clic en “Inicio”, escribir “Panel de Control”, seleccionar “Opciones del Explorador de archivos”, en la pestaña “General” ir a la sección “Acciones al hacer clic en un elemento”, seleccionar “Elegir otra aplicación” y seleccionar la aplicación correspondiente."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Abrir con”, elegir una aplicación propuesta, o en su caso, seleccionar “Elegir otra aplicación” y seleccionar la aplicación correspondiente.",
+      "explanation": "La respuesta correcta es la opción B: Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Abrir con”, elegir una aplicación propuesta, o en su caso, seleccionar “Elegir otra aplicación” y seleccionar la aplicación correspondiente..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Propiedades”, hacer clic en la pestaña “Personalizar”, en el grupo “Íconos de carpeta” seleccionar “Cambiar icono…” y, por último, “Elegir otra aplicación” y seleccionar la aplicación correspondiente.\n• C) Hacer clic en “Inicio”, seleccionar “Configuración”, en el menú lateral izquierdo seleccionar la sección “Aplicaciones”, en el panel principal seleccionar la opción “Configuración avanzada de aplicaciones” y, por último, hacer clic en “Elegir otra aplicación” y seleccionar la aplicación correspondiente.\n• D) Hacer clic en “Inicio”, escribir “Panel de Control”, seleccionar “Opciones del Explorador de archivos”, en la pestaña “General” ir a la sección “Acciones al hacer clic en un elemento”, seleccionar “Elegir otra aplicación” y seleccionar la aplicación correspondiente."
+    },
+    {
+      "id": "2026-modelo-b-seg-29",
+      "number": 29,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Cuál de las siguientes acciones mejora la accesibilidad en Microsoft Word 365?",
+      "options": {
+        "a": "Agregar texto alternativo a las imágenes y objetos visuales.",
+        "b": "Utilizar tablas para organizar el contenido.",
+        "c": "Escribir la URL completa de una página web en el documento.",
+        "d": "Utilizar colores sin contraste en el texto."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Agregar texto alternativo a las imágenes y objetos visuales.",
+      "explanation": "La respuesta correcta es la opción A: Agregar texto alternativo a las imágenes y objetos visuales..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) Utilizar tablas para organizar el contenido.\n• C) Escribir la URL completa de una página web en el documento.\n• D) Utilizar colores sin contraste en el texto."
+    },
+    {
+      "id": "2026-modelo-b-seg-30",
+      "number": 30,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Qué sucede en Microsoft Word 365 al escribir =rand() en una línea en blanco y presionar la tecla Enter?",
+      "options": {
+        "a": "Se insertan números aleatorios en el documento.",
+        "b": "No ocurre nada, ya que Word no permite el uso de funciones.",
+        "c": "Se genera automáticamente texto de relleno compuesto por párrafos predefinidos.",
+        "d": "Se abre un cuadro de diálogo para configurar opciones avanzadas de texto."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Se genera automáticamente texto de relleno compuesto por párrafos predefinidos.",
+      "explanation": "La respuesta correcta es la opción C: Se genera automáticamente texto de relleno compuesto por párrafos predefinidos..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Se insertan números aleatorios en el documento.\n• B) No ocurre nada, ya que Word no permite el uso de funciones.\n• D) Se abre un cuadro de diálogo para configurar opciones avanzadas de texto."
+    },
+    {
+      "id": "2026-modelo-b-seg-31",
+      "number": 31,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Word 365 configurado en español, ¿qué acción se realiza al presionar la combinación de teclas CTRL + B dentro de un documento?",
+      "options": {
+        "a": "Se abre el cuadro de diálogo “Buscar y reemplazar”.",
+        "b": "Abre el panel de tareas de Navegación para buscar en el contenido del documento.",
+        "c": "Se guarda el documento con un nuevo nombre.",
+        "d": "Se inserta una nota al pie."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Abre el panel de tareas de Navegación para buscar en el contenido del documento.",
+      "explanation": "La respuesta correcta es la opción B: Abre el panel de tareas de Navegación para buscar en el contenido del documento..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Se abre el cuadro de diálogo “Buscar y reemplazar”.\n• C) Se guarda el documento con un nuevo nombre.\n• D) Se inserta una nota al pie."
+    },
+    {
+      "id": "2026-modelo-b-seg-32",
+      "number": 32,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿En qué situación de las propuestas, Microsoft Excel 365 mostraría el símbolo ##### en una celda?",
+      "options": {
+        "a": "Es un error de visualización y ocurre cuando una celda contiene valores de fecha u hora negativos.",
+        "b": "Es un error que ocurre cuando una celda con una fórmula que utiliza datos de otras celdas o rangos no puede encontrar esas referencias.",
+        "c": "Es un error que ocurre al escribir incorrectamente la fórmula que se pretende utilizar.",
+        "d": "Es un error que suele ocurrir al intentar realizar operaciones matemáticas con celdas que contienen información no numérica."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Es un error de visualización y ocurre cuando una celda contiene valores de fecha u hora negativos.",
+      "explanation": "La respuesta correcta es la opción A: Es un error de visualización y ocurre cuando una celda contiene valores de fecha u hora negativos..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) Es un error que ocurre cuando una celda con una fórmula que utiliza datos de otras celdas o rangos no puede encontrar esas referencias.\n• C) Es un error que ocurre al escribir incorrectamente la fórmula que se pretende utilizar.\n• D) Es un error que suele ocurrir al intentar realizar operaciones matemáticas con celdas que contienen información no numérica."
+    },
+    {
+      "id": "2026-modelo-b-seg-33",
+      "number": 33,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En una hoja de Microsoft Excel 365, donde la Columna A es Fecha, Columna B es Concepto, Columna C es Importe, se utiliza la fórmula =SUMAR.SI.CONJUNTO(C2:C6;B2:B6;\"Nómina\";C2:C6;\">2000\";A2:A6;\">=01/01/2025\";A2:A6;\"<=31/12/2025\"), ¿qué valores se sumarán?",
+      "options": {
+        "a": "Sumará los importes mayores a 2.000 € del año 2025, siempre que la celda de concepto contenga el texto “Nómina”, aunque no coincida exactamente.",
+        "b": "Sumará los importes de nómina del año 2025 y, además, los importes superiores a 2.000 € de otros conceptos distintos de nómina.",
+        "c": "No devolverá ningún resultado, ya que el rango de suma y uno de los rangos de criterio son el mismo, lo cual provoca un error.",
+        "d": "Sumará los importes correspondientes a nóminas con importe superior a 2.000 € cuyas fechas estén comprendidas en el año 2025."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Sumará los importes correspondientes a nóminas con importe superior a 2.000 € cuyas fechas estén comprendidas en el año 2025.",
+      "explanation": "La respuesta correcta es la opción D: Sumará los importes correspondientes a nóminas con importe superior a 2.000 € cuyas fechas estén comprendidas en el año 2025..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Sumará los importes mayores a 2.000 € del año 2025, siempre que la celda de concepto contenga el texto “Nómina”, aunque no coincida exactamente.\n• B) Sumará los importes de nómina del año 2025 y, además, los importes superiores a 2.000 € de otros conceptos distintos de nómina.\n• C) No devolverá ningún resultado, ya que el rango de suma y uno de los rangos de criterio son el mismo, lo cual provoca un error."
+    },
+    {
+      "id": "2026-modelo-b-seg-34",
+      "number": 34,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "La función en Microsoft Excel 365 que comprueba si la entrada coincide con el patrón y devuelve VERDADERO o FALSO se denomina:",
+      "options": {
+        "a": "ENCONTRAR",
+        "b": "REGEXPRUEBA",
+        "c": "COINCIDIRX",
+        "d": "ESTEXTO"
+      },
+      "correctLetter": "b",
+      "correctAnswer": "REGEXPRUEBA",
+      "explanation": "La respuesta correcta es la opción B: REGEXPRUEBA.\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) ENCONTRAR\n• C) COINCIDIRX\n• D) ESTEXTO"
+    },
+    {
+      "id": "2026-modelo-b-seg-35",
+      "number": 35,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Excel 365, si una celda tiene el valor 1 con formato Número y se cambia a formato de Fecha corta, ¿qué contenido se mostrará visualmente en la celda?",
+      "options": {
+        "a": "01/01/1900",
+        "b": "01/01/1990",
+        "c": "01/01/0001",
+        "d": "1 de enero de 2026"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "01/01/1900",
+      "explanation": "La respuesta correcta es la opción A: 01/01/1900.\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) 01/01/1990\n• C) 01/01/0001\n• D) 1 de enero de 2026"
+    },
+    {
+      "id": "2026-modelo-b-seg-36",
+      "number": 36,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Excel 365, si una celda tiene el valor 0,758 con formato general, se aplica el formato porcentaje y se reducen los decimales a cero, ¿qué contenido se mostrará visualmente en la celda?",
+      "options": {
+        "a": "75 %",
+        "b": "0,76 %",
+        "c": "76 %",
+        "d": "1 %"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "76 %",
+      "explanation": "La respuesta correcta es la opción C: 76 %.\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) 75 %\n• B) 0,76 %\n• D) 1 %"
+    },
+    {
+      "id": "2026-modelo-b-seg-37",
+      "number": 37,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "¿Cuál de las siguientes opciones contiene una función válida de Microsoft Excel 365 diseñada para realizar búsquedas avanzadas?",
+      "options": {
+        "a": "BUSCARV2",
+        "b": "BUSCARMATRIZ",
+        "c": "BUSCARX",
+        "d": "BUSCARAVANZADO"
+      },
+      "correctLetter": "c",
+      "correctAnswer": "BUSCARX",
+      "explanation": "La respuesta correcta es la opción C: BUSCARX.\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) BUSCARV2\n• B) BUSCARMATRIZ\n• D) BUSCARAVANZADO"
+    },
+    {
+      "id": "2026-modelo-b-seg-38",
+      "number": 38,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En un formulario de Microsoft Access 365, ¿cómo se llama la vista que introduce, modifica o accede a la información almacenada en la base de datos?",
+      "options": {
+        "a": "Diseño.",
+        "b": "Presentación.",
+        "c": "Formulario.",
+        "d": "Edición."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Formulario.",
+      "explanation": "La respuesta correcta es la opción C: Formulario..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Diseño.\n• B) Presentación.\n• D) Edición."
+    },
+    {
+      "id": "2026-modelo-b-seg-39",
+      "number": 39,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Los formularios en Microsoft Access 365 tienen varios modos o vistas a los que se accede desde el botón Ver de la pestaña Inicio. ¿Cuáles son estas vistas?",
+      "options": {
+        "a": "Borrador, Formulario e Impresión.",
+        "b": "Edición, Diseño y Presentación.",
+        "c": "Diseño, Formulario y Presentación.",
+        "d": "Hoja de datos, Formulario y Diseño."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Diseño, Formulario y Presentación.",
+      "explanation": "La respuesta correcta es la opción C: Diseño, Formulario y Presentación..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Borrador, Formulario e Impresión.\n• B) Edición, Diseño y Presentación.\n• D) Hoja de datos, Formulario y Diseño."
+    },
+    {
+      "id": "2026-modelo-b-seg-40",
+      "number": 40,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "Para importar un archivo HTML en Microsoft Access 365 desde la pestaña Datos externos, ¿cuál de las siguientes opciones de menú se debe utilizar?",
+      "options": {
+        "a": "De un archivo.",
+        "b": "De una base de datos.",
+        "c": "De servicios en línea.",
+        "d": "De otros orígenes."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "De un archivo.",
+      "explanation": "La respuesta correcta es la opción A: De un archivo..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) De una base de datos.\n• C) De servicios en línea.\n• D) De otros orígenes."
+    },
+    {
+      "id": "2026-modelo-b-seg-41",
+      "number": 41,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Outlook 365 versión escritorio, ¿qué función permite programar el envío de un correo electrónico para que se remita en una fecha y hora específicas, en lugar de enviarse inmediatamente?",
+      "options": {
+        "a": "Crear una regla de envío diferido desde la pestaña Inicio > Reglas > Administrar reglas y alertas, aplicable a todos los mensajes salientes de forma global.",
+        "b": "Acceder a la pestaña Insertar > Programar envío y definir el intervalo de tiempo antes de redactar el cuerpo del mensaje.",
+        "c": "Seleccionar la pestaña Opciones, en el grupo Más Opciones, hacer clic en el botón \"Retrasar entrega\", y configurar la opción \"No entregar antes de\" con la fecha y hora deseadas.",
+        "d": "Guardar el correo en la carpeta de Borradores y configurar una tarea de sincronización programada en el menú Archivo."
+      },
+      "correctLetter": "c",
+      "correctAnswer": "Seleccionar la pestaña Opciones, en el grupo Más Opciones, hacer clic en el botón \"Retrasar entrega\", y configurar la opción \"No entregar antes de\" con la fecha y hora deseadas.",
+      "explanation": "La respuesta correcta es la opción C: Seleccionar la pestaña Opciones, en el grupo Más Opciones, hacer clic en el botón \"Retrasar entrega\", y configurar la opción \"No entregar antes de\" con la fecha y hora deseadas..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Crear una regla de envío diferido desde la pestaña Inicio > Reglas > Administrar reglas y alertas, aplicable a todos los mensajes salientes de forma global.\n• B) Acceder a la pestaña Insertar > Programar envío y definir el intervalo de tiempo antes de redactar el cuerpo del mensaje.\n• D) Guardar el correo en la carpeta de Borradores y configurar una tarea de sincronización programada en el menú Archivo."
+    },
+    {
+      "id": "2026-modelo-b-seg-42",
+      "number": 42,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En la vista Diseño de una consulta de Microsoft Access 365 sobre una tabla de contratos, se desea filtrar los registros para mostrar únicamente los de “Suministros” cuya fecha de adjudicación sea posterior al 01/01/2025. ¿Cómo deben configurarse correctamente los criterios?",
+      "options": {
+        "a": "En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del campo ‘Fecha de adjudicación’ escribir >#01/01/2025#",
+        "b": "En la fila criterios del campo ‘tipo de contrato’ escribir [Suministros] y en la misma fila del campo ‘Fecha de adjudicación’ escribir >=01/01/2025=",
+        "c": "En la fila criterios del campo ‘tipo de contrato’ escribir *Suministros* y en la misma fila del campo ‘Fecha de adjudicación’ escribir >{01/01/2025}",
+        "d": "En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del campo ‘Fecha de adjudicación’ escribir <#01/01/2025#"
+      },
+      "correctLetter": "a",
+      "correctAnswer": "En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del campo ‘Fecha de adjudicación’ escribir >#01/01/2025#",
+      "explanation": "La respuesta correcta es la opción A: En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del campo ‘Fecha de adjudicación’ escribir >#01/01/2025#.\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) En la fila criterios del campo ‘tipo de contrato’ escribir [Suministros] y en la misma fila del campo ‘Fecha de adjudicación’ escribir >=01/01/2025=\n• C) En la fila criterios del campo ‘tipo de contrato’ escribir *Suministros* y en la misma fila del campo ‘Fecha de adjudicación’ escribir >{01/01/2025}\n• D) En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del campo ‘Fecha de adjudicación’ escribir <#01/01/2025#"
+    },
+    {
+      "id": "2026-modelo-b-seg-43",
+      "number": 43,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Access 365, ¿qué nombre recibe la propiedad de campo que contiene el mensaje asociado a la infracción de la Regla de validación?",
+      "options": {
+        "a": "Valor de validación.",
+        "b": "Título de validación.",
+        "c": "Máscara de validación.",
+        "d": "Texto de validación."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Texto de validación.",
+      "explanation": "La respuesta correcta es la opción D: Texto de validación..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Valor de validación.\n• B) Título de validación.\n• C) Máscara de validación."
+    },
+    {
+      "id": "2026-modelo-b-seg-44",
+      "number": 44,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En el calendario de Microsoft Outlook 365, ¿cuál es una de las utilidades principales del Asistente para programación al organizar una convocatoria de reunión en la misma organización?",
+      "options": {
+        "a": "Enviar de forma automatizada las invitaciones a todos los contactos de la organización sin necesidad de seleccionarlos manualmente.",
+        "b": "Permitir visualizar fácilmente la disponibilidad de los asistentes para elegir una fecha y encontrar un intervalo horario compatible con todos los participantes.",
+        "c": "Bloquear las franjas horarias en los calendarios de los invitados sin necesidad de conformidad.",
+        "d": "Configurar de forma automática el patrón de periodicidad diaria para convertir cualquier cita puntual en una reunión recurrente."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "Permitir visualizar fácilmente la disponibilidad de los asistentes para elegir una fecha y encontrar un intervalo horario compatible con todos los participantes.",
+      "explanation": "La respuesta correcta es la opción B: Permitir visualizar fácilmente la disponibilidad de los asistentes para elegir una fecha y encontrar un intervalo horario compatible con todos los participantes..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Enviar de forma automatizada las invitaciones a todos los contactos de la organización sin necesidad de seleccionarlos manualmente.\n• C) Bloquear las franjas horarias en los calendarios de los invitados sin necesidad de conformidad.\n• D) Configurar de forma automática el patrón de periodicidad diaria para convertir cualquier cita puntual en una reunión recurrente."
+    },
+    {
+      "id": "2026-modelo-b-seg-45",
+      "number": 45,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Outlook 365, ¿es posible cancelar el envío de un correo electrónico inmediatamente después de haber pulsado el botón Enviar?",
+      "options": {
+        "a": "Sí, utilizando la función \"Recuperar este mensaje\", pero se recupera solo cuando ambos usuarios tengan cuentas de Microsoft 365 en la misma organización y que el destinatario aún no haya abierto el correo.",
+        "b": "Sí, siempre que se active la función \"Deshacer envío\" en los ajustes, lo cual permite borrar el rastro del mensaje en el servidor del destinatario sin excepciones durante los primeros 30 segundos.",
+        "c": "Sí, mediante la opción \"Anular entrega\", que requiere instalar un plug-in de administración avanzada en el equipo del remitente para habilitar la eliminación del mensaje en servidores externos.",
+        "d": "No, una vez que el botón \"Enviar\" es pulsado, el protocolo SMTP impide cualquier modificación o eliminación en el buzón de destino por razones de integridad y seguridad."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Sí, utilizando la función \"Recuperar este mensaje\", pero se recupera solo cuando ambos usuarios tengan cuentas de Microsoft 365 en la misma organización y que el destinatario aún no haya abierto el correo.",
+      "explanation": "La respuesta correcta es la opción A: Sí, utilizando la función \"Recuperar este mensaje\", pero se recupera solo cuando ambos usuarios tengan cuentas de Microsoft 365 en la misma organización y que el destinatario aún no haya abierto el correo..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) Sí, siempre que se active la función \"Deshacer envío\" en los ajustes, lo cual permite borrar el rastro del mensaje en el servidor del destinatario sin excepciones durante los primeros 30 segundos.\n• C) Sí, mediante la opción \"Anular entrega\", que requiere instalar un plug-in de administración avanzada en el equipo del remitente para habilitar la eliminación del mensaje en servidores externos.\n• D) No, una vez que el botón \"Enviar\" es pulsado, el protocolo SMTP impide cualquier modificación o eliminación en el buzón de destino por razones de integridad y seguridad."
+    },
+    {
+      "id": "2026-modelo-b-seg-46",
+      "number": 46,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Outlook 365, al redactar un nuevo mensaje y acceder a las opciones del menú Cifrar (dentro de la pestaña Opciones), ¿cuál es una de las opciones disponibles para restringir las acciones del destinatario sobre el correo?",
+      "options": {
+        "a": "No imprimir.",
+        "b": "No reenviar.",
+        "c": "No copiar texto.",
+        "d": "No imprimir pantalla."
+      },
+      "correctLetter": "b",
+      "correctAnswer": "No reenviar.",
+      "explanation": "La respuesta correcta es la opción B: No reenviar..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) No imprimir.\n• C) No copiar texto.\n• D) No imprimir pantalla."
+    },
+    {
+      "id": "2026-modelo-b-seg-47",
+      "number": 47,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál es la función principal de un servidor DHCP en una red local?",
+      "options": {
+        "a": "Traducir nombres de dominio legibles en direcciones IP numéricas.",
+        "b": "Filtrar el tráfico malicioso proveniente de Internet.",
+        "c": "Almacenar páginas web para que carguen más rápido.",
+        "d": "Asignar automáticamente direcciones IP dinámicas a los dispositivos que se conectan."
+      },
+      "correctLetter": "d",
+      "correctAnswer": "Asignar automáticamente direcciones IP dinámicas a los dispositivos que se conectan.",
+      "explanation": "La respuesta correcta es la opción D: Asignar automáticamente direcciones IP dinámicas a los dispositivos que se conectan..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• A) Traducir nombres de dominio legibles en direcciones IP numéricas.\n• B) Filtrar el tráfico malicioso proveniente de Internet.\n• C) Almacenar páginas web para que carguen más rápido."
+    },
+    {
+      "id": "2026-modelo-b-seg-48",
+      "number": 48,
+      "part": "Segunda parte",
+      "topic": "Organización del Estado",
+      "text": "¿Cuál de las siguientes opciones define al sistema de nombres de dominio (DNS) en Internet?",
+      "options": {
+        "a": "Es un protocolo estándar del sector que asigna nombres de dominio a direcciones IP, lo que permite la resolución de nombres para ordenadores y usuarios.",
+        "b": "Es el software encargado de asignar automáticamente direcciones IP únicas que identifiquen a cualquier dispositivo que se conecte a nuestra red.",
+        "c": "Es el complemento necesario para que la dirección IP sirva realmente para identificar un dispositivo en una red.",
+        "d": "Es el hardware que permite conectarnos a la red. Puede ser una tarjeta inalámbrica, un adaptador Bluetooth, el conector para red cableada o todos según el tipo de dispositivo."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Es un protocolo estándar del sector que asigna nombres de dominio a direcciones IP, lo que permite la resolución de nombres para ordenadores y usuarios.",
+      "explanation": "La respuesta correcta es la opción A: Es un protocolo estándar del sector que asigna nombres de dominio a direcciones IP, lo que permite la resolución de nombres para ordenadores y usuarios..\nTema: Organización del Estado. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) Es el software encargado de asignar automáticamente direcciones IP únicas que identifiquen a cualquier dispositivo que se conecte a nuestra red.\n• C) Es el complemento necesario para que la dirección IP sirva realmente para identificar un dispositivo en una red.\n• D) Es el hardware que permite conectarnos a la red. Puede ser una tarjeta inalámbrica, un adaptador Bluetooth, el conector para red cableada o todos según el tipo de dispositivo."
+    },
+    {
+      "id": "2026-modelo-b-seg-49",
+      "number": 49,
+      "part": "Segunda parte",
+      "topic": "Ofimática",
+      "text": "En Microsoft Outlook 365, al realizar una mención en el cuerpo de un correo electrónico escribiendo el símbolo @ seguido del nombre del usuario de la misma organización, ¿qué acción ejecuta el sistema automáticamente si el contacto mencionado no estaba incluido previamente como destinatario?",
+      "options": {
+        "a": "Resalta el nombre de la persona en el cuerpo y añade automáticamente su dirección al campo “Para”.",
+        "b": "Únicamente resalta el nombre de la persona en el cuerpo del mensaje para dar énfasis visual.",
+        "c": "Inserta el nombre en el cuerpo del mensaje y añade a la persona en el campo de copia carbón (CC).",
+        "d": "Resalta el nombre, añade a la persona como destinataria y marca el mensaje con “Importancia alta” por defecto."
+      },
+      "correctLetter": "a",
+      "correctAnswer": "Resalta el nombre de la persona en el cuerpo y añade automáticamente su dirección al campo “Para”.",
+      "explanation": "La respuesta correcta es la opción A: Resalta el nombre de la persona en el cuerpo y añade automáticamente su dirección al campo “Para”..\nTema: Ofimática. Bloque: Segunda parte.\nPor qué las otras opciones no son correctas:\n• B) Únicamente resalta el nombre de la persona en el cuerpo del mensaje para dar énfasis visual.\n• C) Inserta el nombre en el cuerpo del mensaje y añade a la persona en el campo de copia carbón (CC).\n• D) Resalta el nombre, añade a la persona como destinataria y marca el mensaje con “Importancia alta” por defecto."
+    }
+  ]
+}

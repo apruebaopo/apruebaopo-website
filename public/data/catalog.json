@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2024-modelo-a",
+    "year": "2024",
+    "modelo": "A",
+    "title": "Examen 2024 — Modelo A",
+    "subtitle": "Auxiliar Administrativo AGE — Ingreso libre",
+    "keyType": "definitiva",
+    "questionCount": 89,
+    "file": "/data/2024-modelo-a.json"
+  },
+  {
+    "id": "2024-modelo-b",
+    "year": "2024",
+    "modelo": "B",
+    "title": "Examen 2024 — Modelo B",
+    "subtitle": "Auxiliar Administrativo AGE — Ingreso libre",
+    "keyType": "definitiva",
+    "questionCount": 89,
+    "file": "/data/2024-modelo-b.json"
+  },
+  {
+    "id": "2026-modelo-a",
+    "year": "2026",
+    "modelo": "A",
+    "title": "Examen 2026 — Modelo A",
+    "subtitle": "Auxiliar Administrativo AGE — Convocatoria 2025",
+    "keyType": "provisional",
+    "questionCount": 90,
+    "file": "/data/2026-modelo-a.json"
+  },
+  {
+    "id": "2026-modelo-b",
+    "year": "2026",
+    "modelo": "B",
+    "title": "Examen 2026 — Modelo B",
+    "subtitle": "Auxiliar Administrativo AGE — Convocatoria 2025",
+    "keyType": "provisional",
+    "questionCount": 90,
+    "file": "/data/2026-modelo-b.json"
+  }
+]

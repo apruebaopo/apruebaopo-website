@@ -1,0 +1,13 @@
+{
+  "name": "apruebaopo-marketing-functions",
+  "description": "Waitlist API for ApruebaOPO marketing site",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.4.0",
+    "firebase-functions": "^6.3.2"
+  },
+  "private": true
+}
